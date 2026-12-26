@@ -77,6 +77,7 @@ async function sendAlert({ title, body, click, tags = "musical_note" }) {
       ...(click ? { Click: click } : {}),
     },
     body,
+    signal: AbortSignal.timeout(15000),
   });
   if (!res.ok) console.warn(`ntfy alert failed with HTTP ${res.status}`);
 }
@@ -90,15 +91,18 @@ function pickNumber(obj, keys) {
 }
 
 async function checkJamBaseQuota(seen) {
-  const res = await fetch(`${JBD_BASE}/quota`, { headers: JBD_HEADERS });
+  const res = await fetch(`${JBD_BASE}/quota`, {
+    headers: JBD_HEADERS,
+    signal: AbortSignal.timeout(15000),
+  });
   if (!res.ok) throw new Error(`JamBase /v3/quota failed with HTTP ${res.status}`);
   const raw = await res.json();
   const q = raw?.data ?? (raw?.quota && typeof raw.quota === "object" ? raw.quota : raw);
 
   const limit = pickNumber(q, ["quota", "monthlyQuota", "limit", "includedCalls", "included"]);
-  const used = pickNumber(q, ["callsUsed", "calls_used", "used", "requestsUsed"]);
+  const used = pickNumber(q, ["usedCalls", "callsUsed", "calls_used", "used", "requestsUsed"]);
   const remaining =
-    pickNumber(q, ["callsRemaining", "calls_remaining", "remaining", "requestsRemaining"]) ??
+    pickNumber(q, ["remainingCalls", "callsRemaining", "calls_remaining", "remaining", "requestsRemaining"]) ??
     (limit !== null && used !== null ? limit - used : null);
 
   console.log(`JamBase quota check -> used: ${used ?? "?"}, remaining: ${remaining ?? "?"}, limit: ${limit ?? "?"}`);
@@ -242,7 +246,10 @@ async function syncHub(hub, state, runStart, maxRunCalls) {
     url.searchParams.set("page", String(page));
     if (modifiedFrom) url.searchParams.set("dateModifiedFrom", modifiedFrom);
 
-    const res = await fetch(url, { headers: JBD_HEADERS });
+    const res = await fetch(url, {
+      headers: JBD_HEADERS,
+      signal: AbortSignal.timeout(15000),
+    });
     if (res.status === 429) {
       console.warn(`[${hub.id}] Rate limited (429); stopping early without advancing checkpoint.`);
       complete = false;
@@ -307,17 +314,23 @@ async function syncHub(hub, state, runStart, maxRunCalls) {
 }
 
 // --- Spotify Helpers ---
-async function callSpotify(url, token, maxRetries = 4) {
+async function callSpotify(url, token, maxRetries = 2) {
   for (let attempt = 0; attempt <= maxRetries; attempt++) {
-    const res = await fetch(url, { headers: { Authorization: `Bearer ${token}` } });
+    const res = await fetch(url, {
+      headers: { Authorization: `Bearer ${token}` },
+      signal: AbortSignal.timeout(15000),
+    });
     if (res.status === 429 && attempt < maxRetries) {
-      const wait = Number(res.headers.get("Retry-After") || 2);
-      await sleep((Number.isFinite(wait) && wait > 0 ? wait : 2) * 1000);
+      const rawWait = Number(res.headers.get("Retry-After") || 2);
+      const waitSec = Number.isFinite(rawWait) && rawWait > 0 ? Math.min(rawWait, 20) : 2;
+      console.warn(`Spotify 429 on ${new URL(url).pathname}; waiting ${waitSec}s...`);
+      await sleep(waitSec * 1000);
       continue;
     }
     if (!res.ok) throw new Error(`Spotify HTTP ${res.status} on ${new URL(url).pathname}`);
     return res.json();
   }
+  throw new Error(`Spotify rate-limited on ${new URL(url).pathname}`);
 }
 
 async function getSpotifyToken() {
@@ -332,6 +345,7 @@ async function getSpotifyToken() {
       grant_type: "refresh_token",
       refresh_token: SP_REFRESH,
     }),
+    signal: AbortSignal.timeout(15000),
   });
   const data = await res.json();
   if (!res.ok || !data.access_token) {
@@ -390,10 +404,15 @@ async function getSpotifyArtists(token) {
 
 async function getRecentReleases(artists, token) {
   const cutoff = Date.now() - RELEASE_WINDOW_DAYS * 86400 * 1000;
+  const deadline = Date.now() + 90_000; // Never let album checks eat the whole job
   const releases = [];
   const seenIds = new Set();
 
   for (const artist of artists) {
+    if (Date.now() > deadline) {
+      console.warn("Skipping remaining Spotify album checks to protect runtime budget.");
+      break;
+    }
     try {
       const url = `https://api.spotify.com/v1/artists/${artist.id}/albums?include_groups=album,single&limit=10`;
       const data = await callSpotify(url, token);
@@ -415,8 +434,9 @@ async function getRecentReleases(artists, token) {
       }
     } catch (err) {
       console.warn(`Skipping releases for ${artist.name}: ${err.message}`);
+      if (err.message.includes("429") || err.message.includes("rate-limited")) break;
     }
-    await sleep(200);
+    await sleep(150);
   }
 
   return releases.sort((a, b) => b.releaseDate.localeCompare(a.releaseDate));
