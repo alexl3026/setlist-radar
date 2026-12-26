@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T08:17:47.956Z",
-  "jbdCallsLastRun": 25,
+  "updatedAt": "2026-12-26T08:46:09.128Z",
+  "jbdCallsLastRun": 32,
   "artists": [
     {
       "id": "1Xyo4u8uXC1ZmMpatF05PJ",
@@ -652,6 +652,222 @@
       "image": "https://www.jambase.com/wp-content/uploads/2015/06/def-leppard-1480x832.jpg"
     },
     {
+      "id": "jambase:17195217",
+      "hub": "NYC",
+      "artist": "Def Leppard",
+      "matchedArtists": [
+        "Def Leppard"
+      ],
+      "title": "Def Leppard at Prudential Center",
+      "date": "2027-03-13",
+      "time": "19:00",
+      "status": "scheduled",
+      "previousDate": null,
+      "venue": "Prudential Center",
+      "city": "Newark",
+      "region": {
+        "@type": "State",
+        "identifier": "US-NJ",
+        "name": "New Jersey",
+        "alternateName": "NJ"
+      },
+      "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fdef-leppard-and-goo-goo-dolls-newark-new-jersey-03-13-2027%2Fevent%2F02006546C1A2A458&utm_medium=affiliate&utm_source=jambase",
+      "jambaseUrl": "https://www.jambase.com/show/def-leppard-prudential-center-20270313",
+      "image": "https://www.jambase.com/wp-content/uploads/2015/06/def-leppard-1480x832.jpg"
+    },
+    {
+      "id": "jambase:17575492",
+      "hub": "NYC",
+      "artist": "Flyleaf",
+      "matchedArtists": [
+        "Flyleaf"
+      ],
+      "title": "Flyleaf at The Paramount",
+      "date": "2027-04-21",
+      "time": "19:00",
+      "status": "scheduled",
+      "previousDate": null,
+      "venue": "The Paramount",
+      "city": "Huntington",
+      "region": {
+        "@type": "State",
+        "identifier": "US-NY",
+        "name": "New York",
+        "alternateName": "NY"
+      },
+      "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fflyleaf-with-lacey-sturm-20th-anniv-huntington-new-york-04-21-2027%2Fevent%2F00006581C8C5CBB3&utm_medium=affiliate&utm_source=jambase",
+      "jambaseUrl": "https://www.jambase.com/show/flyleaf-the-paramount-20270421",
+      "image": "https://www.jambase.com/wp-content/uploads/2026/02/flyleaf-2026-press_jamesminchin-1480x832.jpg"
+    },
+    {
+      "id": "jambase:16969157",
+      "hub": "NYC",
+      "artist": "Foreigner",
+      "matchedArtists": [
+        "Foreigner"
+      ],
+      "title": "Foreigner at Beacon Theatre",
+      "date": "2027-04-27",
+      "time": "20:00",
+      "status": "scheduled",
+      "previousDate": null,
+      "venue": "Beacon Theatre",
+      "city": "New York",
+      "region": {
+        "@type": "State",
+        "identifier": "US-NY",
+        "name": "New York",
+        "alternateName": "NY"
+      },
+      "url": "https://www.eventbrite.com/e/1998787787077?aff=ebdijbjambase&utm_source=jambase",
+      "jambaseUrl": "https://www.jambase.com/show/foreigner-beacon-theatre-20270427",
+      "image": "https://www.jambase.com/wp-content/uploads/2025/10/foreigner-1480x832.png"
+    },
+    {
+      "id": "jambase:16969166",
+      "hub": "NYC",
+      "artist": "Foreigner",
+      "matchedArtists": [
+        "Foreigner"
+      ],
+      "title": "Foreigner at The Wellmont Theater",
+      "date": "2027-04-28",
+      "time": "20:00",
+      "status": "scheduled",
+      "previousDate": null,
+      "venue": "The Wellmont Theater",
+      "city": "Montclair",
+      "region": {
+        "@type": "State",
+        "identifier": "US-NJ",
+        "name": "New Jersey",
+        "alternateName": "NJ"
+      },
+      "url": "https://www.eventbrite.com/e/1998789853257?aff=ebdijbjambase&utm_source=jambase",
+      "jambaseUrl": "https://www.jambase.com/show/foreigner-the-wellmont-theater-20270428",
+      "image": "https://www.jambase.com/wp-content/uploads/2025/10/foreigner-1480x832.png"
+    },
+    {
+      "id": "jambase:16969160",
+      "hub": "NYC",
+      "artist": "Foreigner",
+      "matchedArtists": [
+        "Foreigner"
+      ],
+      "title": "Foreigner at The Capitol Theatre",
+      "date": "2027-04-30",
+      "time": "20:00",
+      "status": "scheduled",
+      "previousDate": null,
+      "venue": "The Capitol Theatre",
+      "city": "Port Chester",
+      "region": {
+        "@type": "State",
+        "identifier": "US-NY",
+        "name": "New York",
+        "alternateName": "NY"
+      },
+      "url": "https://www.eventbrite.com/e/1998791250436?aff=ebdijbjambase&utm_source=jambase",
+      "jambaseUrl": "https://www.jambase.com/show/foreigner-the-capitol-theatre-20270430",
+      "image": "https://www.jambase.com/wp-content/uploads/2025/10/foreigner-1480x832.png"
+    },
+    {
+      "id": "jambase:16969163",
+      "hub": "NYC",
+      "artist": "Foreigner",
+      "matchedArtists": [
+        "Foreigner"
+      ],
+      "title": "Foreigner at Flagstar at Westbury Music Fair",
+      "date": "2027-05-02",
+      "time": "20:00",
+      "status": "scheduled",
+      "previousDate": null,
+      "venue": "Flagstar at Westbury Music Fair",
+      "city": "Westbury",
+      "region": {
+        "@type": "State",
+        "identifier": "US-NY",
+        "name": "New York",
+        "alternateName": "NY"
+      },
+      "url": "https://www.eventbrite.com/e/1998791574405?aff=ebdijbjambase&utm_source=jambase",
+      "jambaseUrl": "https://www.jambase.com/show/foreigner-flagstar-at-westbury-music-fair-20270502",
+      "image": "https://www.jambase.com/wp-content/uploads/2025/10/foreigner-1480x832.png"
+    },
+    {
+      "id": "jambase:17527740",
+      "hub": "NYC",
+      "artist": "Loathe",
+      "matchedArtists": [
+        "Loathe"
+      ],
+      "title": "Loathe at The Wellmont Theater",
+      "date": "2027-05-02",
+      "time": "19:00",
+      "status": "scheduled",
+      "previousDate": null,
+      "venue": "The Wellmont Theater",
+      "city": "Montclair",
+      "region": {
+        "@type": "State",
+        "identifier": "US-NJ",
+        "name": "New Jersey",
+        "alternateName": "NJ"
+      },
+      "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Floathe-no-stranger-to-you-tour-montclair-new-jersey-05-02-2027%2Fevent%2F02006570BAA872DC&utm_medium=affiliate&utm_source=jambase",
+      "jambaseUrl": "https://www.jambase.com/show/loathe-the-wellmont-theater-20270502",
+      "image": "https://www.jambase.com/wp-content/uploads/2023/04/loathe-1480x832.png"
+    },
+    {
+      "id": "jambase:17527769",
+      "hub": "NYC",
+      "artist": "Loathe",
+      "matchedArtists": [
+        "Loathe"
+      ],
+      "title": "Loathe at The Paramount",
+      "date": "2027-05-18",
+      "time": "19:00",
+      "status": "scheduled",
+      "previousDate": null,
+      "venue": "The Paramount",
+      "city": "Huntington",
+      "region": {
+        "@type": "State",
+        "identifier": "US-NY",
+        "name": "New York",
+        "alternateName": "NY"
+      },
+      "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Floathe-no-stranger-to-you-tour-huntington-new-york-05-18-2027%2Fevent%2F00006571A953735A&utm_medium=affiliate&utm_source=jambase",
+      "jambaseUrl": "https://www.jambase.com/show/loathe-the-paramount-20270518",
+      "image": "https://www.jambase.com/wp-content/uploads/2023/04/loathe-1480x832.png"
+    },
+    {
+      "id": "jambase:17261148",
+      "hub": "NYC",
+      "artist": "Papa Roach",
+      "matchedArtists": [
+        "Papa Roach"
+      ],
+      "title": "Papa Roach at Barclays Center",
+      "date": "2027-05-21",
+      "time": "19:00",
+      "status": "scheduled",
+      "previousDate": null,
+      "venue": "Barclays Center",
+      "city": "Brooklyn",
+      "region": {
+        "@type": "State",
+        "identifier": "US-NY",
+        "name": "New York",
+        "alternateName": "NY"
+      },
+      "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fpapa-roach-rise-of-the-roach-brooklyn-new-york-05-21-2027%2Fevent%2F3000654A19CEEA19&utm_medium=affiliate&utm_source=jambase",
+      "jambaseUrl": "https://www.jambase.com/show/papa-roach-barclays-center-20270521",
+      "image": "https://www.jambase.com/wp-content/uploads/2026/10/papa-roach-1480x832.jpg"
+    },
+    {
       "id": "jambase:17261193",
       "hub": "MI",
       "artist": "Papa Roach",
@@ -700,6 +916,54 @@
       "image": "https://www.jambase.com/wp-content/uploads/2015/06/deftones-press-2025-jimmy-fontaine-1480x832.jpg"
     },
     {
+      "id": "jambase:17400682",
+      "hub": "NYC",
+      "artist": "Deftones",
+      "matchedArtists": [
+        "Deftones"
+      ],
+      "title": "Deftones at Forest Hills Stadium",
+      "date": "2027-06-17",
+      "time": "19:00",
+      "status": "scheduled",
+      "previousDate": null,
+      "venue": "Forest Hills Stadium",
+      "city": "Queens",
+      "region": {
+        "@type": "State",
+        "identifier": "US-NY",
+        "name": "New York",
+        "alternateName": "NY"
+      },
+      "url": "https://www.axs.com/events/1673205/deftones-tickets?cid=usaffjambase&utm_source=jambase",
+      "jambaseUrl": "https://www.jambase.com/show/deftones-forest-hills-stadium-20270617",
+      "image": "https://www.jambase.com/wp-content/uploads/2015/06/deftones-press-2025-jimmy-fontaine-1480x832.jpg"
+    },
+    {
+      "id": "jambase:17426307",
+      "hub": "NYC",
+      "artist": "Deftones",
+      "matchedArtists": [
+        "Deftones"
+      ],
+      "title": "Deftones at Forest Hills Stadium",
+      "date": "2027-06-18",
+      "time": "18:00",
+      "status": "scheduled",
+      "previousDate": null,
+      "venue": "Forest Hills Stadium",
+      "city": "Queens",
+      "region": {
+        "@type": "State",
+        "identifier": "US-NY",
+        "name": "New York",
+        "alternateName": "NY"
+      },
+      "url": "https://www.axs.com/events/1705189/deftones-tickets?cid=usaffjambase&utm_source=jambase",
+      "jambaseUrl": "https://www.jambase.com/show/deftones-forest-hills-stadium-20270618",
+      "image": "https://www.jambase.com/wp-content/uploads/2015/06/deftones-press-2025-jimmy-fontaine-1480x832.jpg"
+    },
+    {
       "id": "jambase:17614453",
       "hub": "MI",
       "artist": "Earth, Wind & Fire",
@@ -721,6 +985,102 @@
       },
       "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fan-evening-with-earth-wind-fire-detroit-michigan-06-19-2027%2Fevent%2F08006589F12CB618&utm_medium=affiliate&utm_source=jambase",
       "jambaseUrl": "https://www.jambase.com/show/earth-wind-fire-fox-theatre-20270619",
+      "image": "https://www.jambase.com/wp-content/uploads/2026/10/earth-wind-fire-tour-spring-2027-1480x832.jpg"
+    },
+    {
+      "id": "jambase:17195192",
+      "hub": "NYC",
+      "artist": "Def Leppard",
+      "matchedArtists": [
+        "Def Leppard"
+      ],
+      "title": "Def Leppard at Madison Square Garden",
+      "date": "2027-06-23",
+      "time": "19:00",
+      "status": "scheduled",
+      "previousDate": null,
+      "venue": "Madison Square Garden",
+      "city": "New York",
+      "region": {
+        "@type": "State",
+        "identifier": "US-NY",
+        "name": "New York",
+        "alternateName": "NY"
+      },
+      "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fdef-leppard-and-goo-goo-dolls-new-york-new-york-06-23-2027%2Fevent%2F3B006544E20651DF&utm_medium=affiliate&utm_source=jambase",
+      "jambaseUrl": "https://www.jambase.com/show/def-leppard-madison-square-garden-20270623",
+      "image": "https://www.jambase.com/wp-content/uploads/2015/06/def-leppard-1480x832.jpg"
+    },
+    {
+      "id": "jambase:17614456",
+      "hub": "NYC",
+      "artist": "Earth, Wind & Fire",
+      "matchedArtists": [
+        "Earth, Wind & Fire"
+      ],
+      "title": "Earth, Wind & Fire at Northwell at Jones Beach Theater",
+      "date": "2027-06-24",
+      "time": "20:00",
+      "status": "scheduled",
+      "previousDate": null,
+      "venue": "Northwell at Jones Beach Theater",
+      "city": "Wantagh",
+      "region": {
+        "@type": "State",
+        "identifier": "US-NY",
+        "name": "New York",
+        "alternateName": "NY"
+      },
+      "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fearth-wind-fire-wantagh-new-york-06-24-2027%2Fevent%2F1D006584A2DA36A5&utm_medium=affiliate&utm_source=jambase",
+      "jambaseUrl": "https://www.jambase.com/show/earth-wind-fire-northwell-at-jones-beach-theater-20270624",
+      "image": "https://www.jambase.com/wp-content/uploads/2026/10/earth-wind-fire-tour-spring-2027-1480x832.jpg"
+    },
+    {
+      "id": "jambase:17614443",
+      "hub": "NYC",
+      "artist": "Earth, Wind & Fire",
+      "matchedArtists": [
+        "Earth, Wind & Fire"
+      ],
+      "title": "Earth, Wind & Fire at Beacon Theatre",
+      "date": "2027-06-25",
+      "time": "20:00",
+      "status": "scheduled",
+      "previousDate": null,
+      "venue": "Beacon Theatre",
+      "city": "New York",
+      "region": {
+        "@type": "State",
+        "identifier": "US-NY",
+        "name": "New York",
+        "alternateName": "NY"
+      },
+      "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fearth-wind-fire-new-york-new-york-06-25-2027%2Fevent%2F3B00658BF3F77C8A&utm_medium=affiliate&utm_source=jambase",
+      "jambaseUrl": "https://www.jambase.com/show/earth-wind-fire-beacon-theatre-20270625",
+      "image": "https://www.jambase.com/wp-content/uploads/2026/10/earth-wind-fire-tour-spring-2027-1480x832.jpg"
+    },
+    {
+      "id": "jambase:17614438",
+      "hub": "NYC",
+      "artist": "Earth, Wind & Fire",
+      "matchedArtists": [
+        "Earth, Wind & Fire"
+      ],
+      "title": "Earth, Wind & Fire at Beacon Theatre",
+      "date": "2027-06-26",
+      "time": "20:00",
+      "status": "scheduled",
+      "previousDate": null,
+      "venue": "Beacon Theatre",
+      "city": "New York",
+      "region": {
+        "@type": "State",
+        "identifier": "US-NY",
+        "name": "New York",
+        "alternateName": "NY"
+      },
+      "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fearth-wind-fire-new-york-new-york-06-26-2027%2Fevent%2F3B00658BF3FD7C90&utm_medium=affiliate&utm_source=jambase",
+      "jambaseUrl": "https://www.jambase.com/show/earth-wind-fire-beacon-theatre-20270626",
       "image": "https://www.jambase.com/wp-content/uploads/2026/10/earth-wind-fire-tour-spring-2027-1480x832.jpg"
     },
     {
@@ -749,6 +1109,129 @@
       "image": "https://www.jambase.com/wp-content/uploads/2024/01/third-eye-blind-live-1480x832.jpg"
     },
     {
+      "id": "jambase:17562132",
+      "hub": "NYC",
+      "artist": "Third Eye Blind",
+      "matchedArtists": [
+        "Third Eye Blind",
+        "311"
+      ],
+      "title": "Third Eye Blind at Northwell at Jones Beach Theater",
+      "date": "2027-07-13",
+      "time": "18:15",
+      "status": "scheduled",
+      "previousDate": null,
+      "venue": "Northwell at Jones Beach Theater",
+      "city": "Wantagh",
+      "region": {
+        "@type": "State",
+        "identifier": "US-NY",
+        "name": "New York",
+        "alternateName": "NY"
+      },
+      "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fthird-eye-blind-311-wantagh-new-york-07-13-2027%2Fevent%2F1D006583B6EE3CE7&utm_medium=affiliate&utm_source=jambase",
+      "jambaseUrl": "https://www.jambase.com/show/third-eye-blind-northwell-at-jones-beach-theater-20270713",
+      "image": "https://www.jambase.com/wp-content/uploads/2024/01/third-eye-blind-live-1480x832.jpg"
+    },
+    {
+      "id": "jambase:17562162",
+      "hub": "NYC",
+      "artist": "Third Eye Blind",
+      "matchedArtists": [
+        "Third Eye Blind",
+        "311"
+      ],
+      "title": "Third Eye Blind at Bethel Woods Center For The Arts",
+      "date": "2027-07-14",
+      "time": "18:15",
+      "status": "scheduled",
+      "previousDate": null,
+      "venue": "Bethel Woods Center For The Arts",
+      "city": "Bethel",
+      "region": {
+        "@type": "State",
+        "identifier": "US-NY",
+        "name": "New York",
+        "alternateName": "NY"
+      },
+      "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fthird-eye-blind-311-bethel-new-york-07-14-2027%2Fevent%2F00006583E29B3188&utm_medium=affiliate&utm_source=jambase",
+      "jambaseUrl": "https://www.jambase.com/show/third-eye-blind-bethel-woods-center-for-the-arts-20270714",
+      "image": "https://www.jambase.com/wp-content/uploads/2024/01/third-eye-blind-live-1480x832.jpg"
+    },
+    {
+      "id": "jambase:17562282",
+      "hub": "NYC",
+      "artist": "Third Eye Blind",
+      "matchedArtists": [
+        "Third Eye Blind",
+        "311"
+      ],
+      "title": "Third Eye Blind at PNC Bank Arts Center",
+      "date": "2027-07-16",
+      "time": "18:15",
+      "status": "scheduled",
+      "previousDate": null,
+      "venue": "PNC Bank Arts Center",
+      "city": "Holmdel",
+      "region": {
+        "@type": "State",
+        "identifier": "US-NJ",
+        "name": "New Jersey",
+        "alternateName": "NJ"
+      },
+      "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fthird-eye-blind-311-holmdel-new-jersey-07-16-2027%2Fevent%2F02006583ADC0A7A2&utm_medium=affiliate&utm_source=jambase",
+      "jambaseUrl": "https://www.jambase.com/show/third-eye-blind-pnc-bank-arts-center-20270716",
+      "image": "https://www.jambase.com/wp-content/uploads/2024/01/third-eye-blind-live-1480x832.jpg"
+    },
+    {
+      "id": "jambase:17126005",
+      "hub": "NYC",
+      "artist": "Slipknot",
+      "matchedArtists": [
+        "Slipknot"
+      ],
+      "title": "Slipknot at Citi Field",
+      "date": "2027-07-18",
+      "time": "18:00",
+      "status": "scheduled",
+      "previousDate": null,
+      "venue": "Citi Field",
+      "city": "Queens",
+      "region": {
+        "@type": "State",
+        "identifier": "US-NY",
+        "name": "New York",
+        "alternateName": "NY"
+      },
+      "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fslipknot-sicest-stadium-tour-queens-new-york-07-18-2027%2Fevent%2F1D006533A84229EC&utm_medium=affiliate&utm_source=jambase",
+      "jambaseUrl": "https://www.jambase.com/show/slipknot-citi-field-20270718",
+      "image": "https://www.jambase.com/wp-content/uploads/2026/09/slipknot-press-september-2026-1480x832.jpg"
+    },
+    {
+      "id": "jambase:17417263",
+      "hub": "NYC",
+      "artist": "Foreigner",
+      "matchedArtists": [
+        "Foreigner"
+      ],
+      "title": "Foreigner at Bethel Woods Center For The Arts",
+      "date": "2027-07-18",
+      "time": "19:00",
+      "status": "scheduled",
+      "previousDate": null,
+      "venue": "Bethel Woods Center For The Arts",
+      "city": "Bethel",
+      "region": {
+        "@type": "State",
+        "identifier": "US-NY",
+        "name": "New York",
+        "alternateName": "NY"
+      },
+      "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fforeigner-classic-rock-meets-yacht-rock-bethel-new-york-07-18-2027%2Fevent%2F0000656CC7032639&utm_medium=affiliate&utm_source=jambase",
+      "jambaseUrl": "https://www.jambase.com/show/foreigner-bethel-woods-center-for-the-arts-20270718",
+      "image": "https://www.jambase.com/wp-content/uploads/2025/10/foreigner-1480x832.png"
+    },
+    {
       "id": "jambase:17373262",
       "hub": "MI",
       "artist": "Fall Out Boy",
@@ -772,17 +1255,32 @@
       "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Ffall-out-boy-twilight-of-the-detroit-michigan-07-20-2027%2Fevent%2F08006566C1F559FA&utm_medium=affiliate&utm_source=jambase",
       "jambaseUrl": "https://www.jambase.com/show/fall-out-boy-comerica-park-20270720",
       "image": "https://www.jambase.com/wp-content/uploads/2015/06/fall-out-boy-press-pamela-littky-1480x832.jpg"
+    },
+    {
+      "id": "jambase:17373284",
+      "hub": "NYC",
+      "artist": "Fall Out Boy",
+      "matchedArtists": [
+        "Fall Out Boy",
+        "The Offspring"
+      ],
+      "title": "Fall Out Boy at Citi Field",
+      "date": "2027-08-01",
+      "time": "17:30",
+      "status": "scheduled",
+      "previousDate": null,
+      "venue": "Citi Field",
+      "city": "Queens",
+      "region": {
+        "@type": "State",
+        "identifier": "US-NY",
+        "name": "New York",
+        "alternateName": "NY"
+      },
+      "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Ffall-out-boy-twilight-of-the-queens-new-york-08-01-2027%2Fevent%2F1D006564DAFD3C25&utm_medium=affiliate&utm_source=jambase",
+      "jambaseUrl": "https://www.jambase.com/show/fall-out-boy-citi-field-20270801",
+      "image": "https://www.jambase.com/wp-content/uploads/2015/06/fall-out-boy-press-pamela-littky-1480x832.jpg"
     }
   ],
-  "releases": [
-    {
-      "id": "4GpCWUYCFhE8ZelUvMsCob",
-      "artist": "The Paradox",
-      "title": "A Thousand Miles",
-      "type": "single",
-      "releaseDate": "2026-12-23",
-      "image": "https://i.scdn.co/image/ab67616d0000b273c099f1559016068ab4eea55a",
-      "spotifyUrl": "https://open.spotify.com/album/4GpCWUYCFhE8ZelUvMsCob"
-    }
-  ]
+  "releases": []
 }
