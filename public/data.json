@@ -1,0 +1,788 @@
+{
+  "updatedAt": "2026-12-26T08:17:47.956Z",
+  "jbdCallsLastRun": 25,
+  "artists": [
+    {
+      "id": "1Xyo4u8uXC1ZmMpatF05PJ",
+      "name": "The Weeknd",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb89d3ba07127dd8c954bcb70f",
+      "spotifyUrl": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ",
+      "source": "top"
+    },
+    {
+      "id": "7FBcuc1gsnv6Y1nwFtNRCb",
+      "name": "My Chemical Romance",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb0c55e74e435910793888f7cf",
+      "spotifyUrl": "https://open.spotify.com/artist/7FBcuc1gsnv6Y1nwFtNRCb",
+      "source": "top"
+    },
+    {
+      "id": "6Ghvu1VvMGScGpOUJBAHNH",
+      "name": "Deftones",
+      "image": "https://i.scdn.co/image/ab6761610000e5ebe3ac5eb948e78d9285d1dbdb",
+      "spotifyUrl": "https://open.spotify.com/artist/6Ghvu1VvMGScGpOUJBAHNH",
+      "source": "top"
+    },
+    {
+      "id": "5INjqkS1o8h1imAzPqGZBb",
+      "name": "Tame Impala",
+      "image": "https://i.scdn.co/image/ab6761610000e5ebe412a782245eb20d9626c601",
+      "spotifyUrl": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb",
+      "source": "top"
+    },
+    {
+      "id": "7jefIIksOi1EazgRTfW2Pk",
+      "name": "Electric Light Orchestra",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb6ee22df4403027ae525ced87",
+      "spotifyUrl": "https://open.spotify.com/artist/7jefIIksOi1EazgRTfW2Pk",
+      "source": "top"
+    },
+    {
+      "id": "3ysp8GwsheDcBxP9q65lBg",
+      "name": "Lush",
+      "image": "https://i.scdn.co/image/ab6772690000c46c90d37cca58b8ae55c3ced104",
+      "spotifyUrl": "https://open.spotify.com/artist/3ysp8GwsheDcBxP9q65lBg",
+      "source": "top"
+    },
+    {
+      "id": "7oPftvlwr6VrsViSDV7fJY",
+      "name": "Green Day",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb6ff0cd5ef2ecf733804984bb",
+      "spotifyUrl": "https://open.spotify.com/artist/7oPftvlwr6VrsViSDV7fJY",
+      "source": "top"
+    },
+    {
+      "id": "5Wabl1lPdNOeIn0SQ5A1mp",
+      "name": "Cocteau Twins",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb00f01cecce8a4475c3de0998",
+      "spotifyUrl": "https://open.spotify.com/artist/5Wabl1lPdNOeIn0SQ5A1mp",
+      "source": "top"
+    },
+    {
+      "id": "6XyY86QOPPrYVGvF9ch6wz",
+      "name": "Linkin Park",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb527d95dabbe8b8b527e8136f",
+      "spotifyUrl": "https://open.spotify.com/artist/6XyY86QOPPrYVGvF9ch6wz",
+      "source": "top"
+    },
+    {
+      "id": "1lYT0A0LV5DUfxr6doRP3d",
+      "name": "The Stone Roses",
+      "image": "https://i.scdn.co/image/b402bab4eb25e953eef911e1fde6076e116ce0b2",
+      "spotifyUrl": "https://open.spotify.com/artist/1lYT0A0LV5DUfxr6doRP3d",
+      "source": "top"
+    },
+    {
+      "id": "4tZwfgrHOc3mvqYlEYSvVi",
+      "name": "Daft Punk",
+      "image": "https://i.scdn.co/image/ab6761610000e5ebd3aa7cc0e419b6c459b08e8e",
+      "spotifyUrl": "https://open.spotify.com/artist/4tZwfgrHOc3mvqYlEYSvVi",
+      "source": "top"
+    },
+    {
+      "id": "0lRXEutklZUeNdWIJA1NI0",
+      "name": "CASIOPEA",
+      "image": "https://i.scdn.co/image/ab6761610000e5ebf1725ec0ade97fb35bd29f03",
+      "spotifyUrl": "https://open.spotify.com/artist/0lRXEutklZUeNdWIJA1NI0",
+      "source": "top"
+    },
+    {
+      "id": "2DaxqgrOhkeH0fpeiQq2f4",
+      "name": "Oasis",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb23a08396d484aa0e81d73527",
+      "spotifyUrl": "https://open.spotify.com/artist/2DaxqgrOhkeH0fpeiQq2f4",
+      "source": "top"
+    },
+    {
+      "id": "2Ex4vjQ6mSh5woTlDWto6d",
+      "name": "Masayoshi Takanaka",
+      "image": "https://i.scdn.co/image/ab6761610000e5ebd675cbb190672fb7c8c7a9dd",
+      "spotifyUrl": "https://open.spotify.com/artist/2Ex4vjQ6mSh5woTlDWto6d",
+      "source": "top"
+    },
+    {
+      "id": "3yY2gUcIsjMr8hjo51PoJ8",
+      "name": "The Smiths",
+      "image": "https://i.scdn.co/image/481b980af463122013e4578c08fb8c5cbfaed1e9",
+      "spotifyUrl": "https://open.spotify.com/artist/3yY2gUcIsjMr8hjo51PoJ8",
+      "source": "top"
+    },
+    {
+      "id": "1oPRcJUkloHaRLYx0olBLJ",
+      "name": "Magdalena Bay",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb8257ff04aaf62d848030efeb",
+      "spotifyUrl": "https://open.spotify.com/artist/1oPRcJUkloHaRLYx0olBLJ",
+      "source": "top"
+    },
+    {
+      "id": "3fMbdgg4jU18AjLCKBhRSm",
+      "name": "Michael Jackson",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb997cc9a4aec335d46c9481fd",
+      "spotifyUrl": "https://open.spotify.com/artist/3fMbdgg4jU18AjLCKBhRSm",
+      "source": "top"
+    },
+    {
+      "id": "56dO9zeHKuU5Gvfc2kxHNw",
+      "name": "Chevelle",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb6411cad01afe7d60b448dabc",
+      "spotifyUrl": "https://open.spotify.com/artist/56dO9zeHKuU5Gvfc2kxHNw",
+      "source": "top"
+    },
+    {
+      "id": "7bu3H8JO7d0UbMoVzbo70s",
+      "name": "The Cure",
+      "image": "https://i.scdn.co/image/ab6761610000e5ebdd427c765c409ec02dc3a868",
+      "spotifyUrl": "https://open.spotify.com/artist/7bu3H8JO7d0UbMoVzbo70s",
+      "source": "top"
+    },
+    {
+      "id": "0rvjqX7ttXeg3mTy8Xscbt",
+      "name": "Journey",
+      "image": "https://i.scdn.co/image/ab6761610000e5ebe848dfb35ea4969099662dfd",
+      "spotifyUrl": "https://open.spotify.com/artist/0rvjqX7ttXeg3mTy8Xscbt",
+      "source": "top"
+    },
+    {
+      "id": "165ZgPlLkK7bf5bDoFc6Sb",
+      "name": "Limp Bizkit",
+      "image": "https://i.scdn.co/image/4654955890cb62a6abe9daadfd2b3ecdee8036e4",
+      "spotifyUrl": "https://open.spotify.com/artist/165ZgPlLkK7bf5bDoFc6Sb",
+      "source": "top"
+    },
+    {
+      "id": "74XFHRwlV6OrjEM0A2NCMF",
+      "name": "Paramore",
+      "image": "https://i.scdn.co/image/ab6761610000e5ebb10c34546a4ca2d7faeb8865",
+      "spotifyUrl": "https://open.spotify.com/artist/74XFHRwlV6OrjEM0A2NCMF",
+      "source": "top"
+    },
+    {
+      "id": "2rc78XDH9zuJP6bm78lU8Z",
+      "name": "Derek & The Dominos",
+      "image": "https://i.scdn.co/image/cfec75171b6394ae543eb906e86e4d50cbafd9dc",
+      "spotifyUrl": "https://open.spotify.com/artist/2rc78XDH9zuJP6bm78lU8Z",
+      "source": "top"
+    },
+    {
+      "id": "3G3Gdm0ZRAOxLrbyjfhii5",
+      "name": "my bloody valentine",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb21c79e4e6e1af6af9b94d3a0",
+      "spotifyUrl": "https://open.spotify.com/artist/3G3Gdm0ZRAOxLrbyjfhii5",
+      "source": "top"
+    },
+    {
+      "id": "4uFZsG1vXrPcvnZ4iSQyrx",
+      "name": "C418",
+      "image": "https://i.scdn.co/image/ab6761610000e5eba9b8234e3071836212561d19",
+      "spotifyUrl": "https://open.spotify.com/artist/4uFZsG1vXrPcvnZ4iSQyrx",
+      "source": "top"
+    },
+    {
+      "id": "4G9wSdX0klmoHfjm9i6DLd",
+      "name": "Loathe",
+      "image": "https://i.scdn.co/image/ab6761610000e5ebc4e8bc66dcecb7e07a32871b",
+      "spotifyUrl": "https://open.spotify.com/artist/4G9wSdX0klmoHfjm9i6DLd",
+      "source": "top"
+    },
+    {
+      "id": "1gR0gsQYfi6joyO1dlp76N",
+      "name": "Justice",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb31f6a05c867dce1ef426c2e0",
+      "spotifyUrl": "https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N",
+      "source": "top"
+    },
+    {
+      "id": "4S2yOnmsWW97dT87yVoaSZ",
+      "name": "NOFX",
+      "image": "https://i.scdn.co/image/ab6772690000c46cddcf65625878991cf30658be",
+      "spotifyUrl": "https://open.spotify.com/artist/4S2yOnmsWW97dT87yVoaSZ",
+      "source": "top"
+    },
+    {
+      "id": "2yrbLiuBmc9j81lTX3XUuI",
+      "name": "The Jacksons",
+      "image": "https://i.scdn.co/image/ab6761610000e5ebf1bfe2ad0c6fb9743556c584",
+      "spotifyUrl": "https://open.spotify.com/artist/2yrbLiuBmc9j81lTX3XUuI",
+      "source": "top"
+    },
+    {
+      "id": "1LZEQNv7sE11VDY3SdxQeN",
+      "name": "Bee Gees",
+      "image": "https://i.scdn.co/image/1d5a05673975ba0c378cd280344e000b0b865620",
+      "spotifyUrl": "https://open.spotify.com/artist/1LZEQNv7sE11VDY3SdxQeN",
+      "source": "top"
+    },
+    {
+      "id": "22bE4uQ6baNwSHPVcDxLCe",
+      "name": "The Rolling Stones",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb2b72b000ac948eba03bb3afe",
+      "spotifyUrl": "https://open.spotify.com/artist/22bE4uQ6baNwSHPVcDxLCe",
+      "source": "top"
+    },
+    {
+      "id": "4DUQBYAyOTZotSEdKhaf6c",
+      "name": "Basement",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb1fa6ef6ef1a7e759a348ef5b",
+      "spotifyUrl": "https://open.spotify.com/artist/4DUQBYAyOTZotSEdKhaf6c",
+      "source": "top"
+    },
+    {
+      "id": "2iE18Oxc8YSumAU232n4rW",
+      "name": "The Jackson 5",
+      "image": "https://i.scdn.co/image/ab6761610000e5ebb1c1521f729404e6593fdac5",
+      "spotifyUrl": "https://open.spotify.com/artist/2iE18Oxc8YSumAU232n4rW",
+      "source": "top"
+    },
+    {
+      "id": "3RNrq3jvMZxD9ZyoOZbQOD",
+      "name": "Korn",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb29af2ffb6f4ddd6324f878bc",
+      "spotifyUrl": "https://open.spotify.com/artist/3RNrq3jvMZxD9ZyoOZbQOD",
+      "source": "top"
+    },
+    {
+      "id": "5qm3bAgsYq5aBOymqkM4gG",
+      "name": "Makoto Matsushita",
+      "image": "https://i.scdn.co/image/ab67616d0000b273e3999c2a5bcf80a80742d8ea",
+      "spotifyUrl": "https://open.spotify.com/artist/5qm3bAgsYq5aBOymqkM4gG",
+      "source": "top"
+    },
+    {
+      "id": "2cnMpRsOVqtPMfq7YiFE6K",
+      "name": "Van Halen",
+      "image": "https://i.scdn.co/image/ab6761610000e5ebd8475001d2700686e1008dfb",
+      "spotifyUrl": "https://open.spotify.com/artist/2cnMpRsOVqtPMfq7YiFE6K",
+      "source": "top"
+    },
+    {
+      "id": "0iEtIxbK0KxaSlF7G42ZOp",
+      "name": "Metro Boomin",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb28f1e72b31e756ea3f3a51e7",
+      "spotifyUrl": "https://open.spotify.com/artist/0iEtIxbK0KxaSlF7G42ZOp",
+      "source": "top"
+    },
+    {
+      "id": "4QQgXkCYTt3BlENzhyNETg",
+      "name": "Earth, Wind & Fire",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb9722e16a886767adf1178f92",
+      "spotifyUrl": "https://open.spotify.com/artist/4QQgXkCYTt3BlENzhyNETg",
+      "source": "top"
+    },
+    {
+      "id": "41Q0HrwWBtuUkJc7C1Rp6K",
+      "name": "311",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb16b06f19229dc1ceb654a250",
+      "spotifyUrl": "https://open.spotify.com/artist/41Q0HrwWBtuUkJc7C1Rp6K",
+      "source": "top"
+    },
+    {
+      "id": "36QJpDe2go2KgaRleHCDTp",
+      "name": "Led Zeppelin",
+      "image": "https://i.scdn.co/image/207803ce008388d3427a685254f9de6a8f61dc2e",
+      "spotifyUrl": "https://open.spotify.com/artist/36QJpDe2go2KgaRleHCDTp",
+      "source": "top"
+    },
+    {
+      "id": "5K4W6rqBFWDnAN6FQUkS6x",
+      "name": "Kanye West",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb6e835a500e791bf9c27a422a",
+      "spotifyUrl": "https://open.spotify.com/artist/5K4W6rqBFWDnAN6FQUkS6x",
+      "source": "top"
+    },
+    {
+      "id": "695W5F2Ih8dYahLdjVOIoH",
+      "name": "Christopher Cross",
+      "image": "https://i.scdn.co/image/ab6761610000e5eba2e75d072e19a6150744f924",
+      "spotifyUrl": "https://open.spotify.com/artist/695W5F2Ih8dYahLdjVOIoH",
+      "source": "top"
+    },
+    {
+      "id": "6Rx1JKzBrSzoKQtmbVmBnM",
+      "name": "Hayley Williams",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb195bd87b60599b7a3f19abf1",
+      "spotifyUrl": "https://open.spotify.com/artist/6Rx1JKzBrSzoKQtmbVmBnM",
+      "source": "top"
+    },
+    {
+      "id": "6TcnmlCSxihzWOQJ8k0rNS",
+      "name": "Third Eye Blind",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb6b1e8135b0741308a3f38ded",
+      "spotifyUrl": "https://open.spotify.com/artist/6TcnmlCSxihzWOQJ8k0rNS",
+      "source": "top"
+    },
+    {
+      "id": "0WwSkZ7LtFUFjGjMZBMt6T",
+      "name": "Dire Straits",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb4bdaa8c5e65b64f50549c393",
+      "spotifyUrl": "https://open.spotify.com/artist/0WwSkZ7LtFUFjGjMZBMt6T",
+      "source": "top"
+    },
+    {
+      "id": "2UazAtjfzqBF0Nho2awK4z",
+      "name": "Stone Temple Pilots",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb4bb64f87db255d76538b905f",
+      "spotifyUrl": "https://open.spotify.com/artist/2UazAtjfzqBF0Nho2awK4z",
+      "source": "top"
+    },
+    {
+      "id": "0xGtOrmB2hnrNRLG3vhpSo",
+      "name": "Anri",
+      "image": "https://i.scdn.co/image/ab67616d0000b273cfd93d36fe2365f9436587d1",
+      "spotifyUrl": "https://open.spotify.com/artist/0xGtOrmB2hnrNRLG3vhpSo",
+      "source": "top"
+    },
+    {
+      "id": "2dB3VxAmEw5Dqewiha1oO1",
+      "name": "The Greatest Bits",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb7394fb3a799a1c5a87bc5343",
+      "spotifyUrl": "https://open.spotify.com/artist/2dB3VxAmEw5Dqewiha1oO1",
+      "source": "top"
+    },
+    {
+      "id": "72X6FHxaShda0XeQw3vbeF",
+      "name": "Slowdive",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb653481f50df3c11791d6132a",
+      "spotifyUrl": "https://open.spotify.com/artist/72X6FHxaShda0XeQw3vbeF",
+      "source": "top"
+    },
+    {
+      "id": "08GQAI4eElDnROBrJRGE0X",
+      "name": "Fleetwood Mac",
+      "image": "https://i.scdn.co/image/ab6761610000e5ebc8752dd511cda8c31e9daee8",
+      "spotifyUrl": "https://open.spotify.com/artist/08GQAI4eElDnROBrJRGE0X",
+      "source": "top"
+    },
+    {
+      "id": "20JZFwl6HVl6yg8a4H3ZqK",
+      "name": "Panic! At The Disco",
+      "image": "https://i.scdn.co/image/ab6761610000e5ebb256ae9a4b82bfff97776ae2",
+      "spotifyUrl": "https://open.spotify.com/artist/20JZFwl6HVl6yg8a4H3ZqK",
+      "source": "top"
+    },
+    {
+      "id": "0p4nmQO2msCgU4IF37Wi3j",
+      "name": "Avril Lavigne",
+      "image": "https://i.scdn.co/image/ab6761610000e5ebcea575e8c9519d4367984256",
+      "spotifyUrl": "https://open.spotify.com/artist/0p4nmQO2msCgU4IF37Wi3j",
+      "source": "top"
+    },
+    {
+      "id": "5eAWCfyUhZtHHtBdNk56l1",
+      "name": "System Of A Down",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb60063d3451ade8f9fab397c2",
+      "spotifyUrl": "https://open.spotify.com/artist/5eAWCfyUhZtHHtBdNk56l1",
+      "source": "top"
+    },
+    {
+      "id": "0du5cEVh5yTK9QJze8zA0C",
+      "name": "Bruno Mars",
+      "image": "https://i.scdn.co/image/ab6761610000e5ebc7688aad1bf03986934d7e26",
+      "spotifyUrl": "https://open.spotify.com/artist/0du5cEVh5yTK9QJze8zA0C",
+      "source": "top"
+    },
+    {
+      "id": "6FBDaR13swtiWwGhX1WQsP",
+      "name": "blink-182",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb5da36f8b98dd965336a1507a",
+      "spotifyUrl": "https://open.spotify.com/artist/6FBDaR13swtiWwGhX1WQsP",
+      "source": "top"
+    },
+    {
+      "id": "1IHjrY7ygKbmLVoUV1VcXc",
+      "name": "Superheaven",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb70e164a7c5093e347f46edb0",
+      "spotifyUrl": "https://open.spotify.com/artist/1IHjrY7ygKbmLVoUV1VcXc",
+      "source": "top"
+    },
+    {
+      "id": "4IliztYDlfMvzQzbx50o60",
+      "name": "Flyleaf",
+      "image": "https://i.scdn.co/image/ab6761610000e5ebf806c08eef7d367476b561d0",
+      "spotifyUrl": "https://open.spotify.com/artist/4IliztYDlfMvzQzbx50o60",
+      "source": "top"
+    },
+    {
+      "id": "05fG473iIaoy82BF1aGhL8",
+      "name": "Slipknot",
+      "image": "https://i.scdn.co/image/ab6761610000e5ebf5bd8b1496eb4fb7ca5031ad",
+      "spotifyUrl": "https://open.spotify.com/artist/05fG473iIaoy82BF1aGhL8",
+      "source": "top"
+    },
+    {
+      "id": "4lxfqrEsLX6N1N4OCSkILp",
+      "name": "Phil Collins",
+      "image": "https://i.scdn.co/image/ab6761610000e5ebe1b4af6dd9cad1b03d03218d",
+      "spotifyUrl": "https://open.spotify.com/artist/4lxfqrEsLX6N1N4OCSkILp",
+      "source": "top"
+    },
+    {
+      "id": "7gW0r5CkdEUMm42w9XpyZO",
+      "name": "Laufey",
+      "image": "https://i.scdn.co/image/ab6761610000e5ebc751deb23ed62e7cadfb669a",
+      "spotifyUrl": "https://open.spotify.com/artist/7gW0r5CkdEUMm42w9XpyZO",
+      "source": "top"
+    },
+    {
+      "id": "4UXqAaa6dQYAk18Lv7PEgX",
+      "name": "Fall Out Boy",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb1854c707ee739f6bba1111ee",
+      "spotifyUrl": "https://open.spotify.com/artist/4UXqAaa6dQYAk18Lv7PEgX",
+      "source": "top"
+    },
+    {
+      "id": "5fScAXreYFnuqwOgBsJgSd",
+      "name": "The Charlatans",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb32f1361e85bd5e0f0943b139",
+      "spotifyUrl": "https://open.spotify.com/artist/5fScAXreYFnuqwOgBsJgSd",
+      "source": "top"
+    },
+    {
+      "id": "4RddZ3iHvSpGV4dvATac9X",
+      "name": "Papa Roach",
+      "image": "https://i.scdn.co/image/ab6761610000e5ebd3757f63ec317d0309a8115a",
+      "spotifyUrl": "https://open.spotify.com/artist/4RddZ3iHvSpGV4dvATac9X",
+      "source": "top"
+    },
+    {
+      "id": "0EdvGhlC1FkGItLOWQzG4J",
+      "name": "Sublime",
+      "image": "https://i.scdn.co/image/ab6761610000e5ebe726280500259dbdb97a8be4",
+      "spotifyUrl": "https://open.spotify.com/artist/0EdvGhlC1FkGItLOWQzG4J",
+      "source": "top"
+    },
+    {
+      "id": "1w5Kfo2jwwIPruYS2UWh56",
+      "name": "Pearl Jam",
+      "image": "https://i.scdn.co/image/ab6761610000e5ebe431fb8ba17cdee73e4ce08a",
+      "spotifyUrl": "https://open.spotify.com/artist/1w5Kfo2jwwIPruYS2UWh56",
+      "source": "top"
+    },
+    {
+      "id": "3nnQpaTvKb5jCQabZefACI",
+      "name": "Jeff Buckley",
+      "image": "https://i.scdn.co/image/67779606c7f151618a28f62b1d24fb514d39dacf",
+      "spotifyUrl": "https://open.spotify.com/artist/3nnQpaTvKb5jCQabZefACI",
+      "source": "top"
+    },
+    {
+      "id": "6Q192DXotxtaysaqNPy5yR",
+      "name": "Amy Winehouse",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb2ceb023b10da17590878e88c",
+      "spotifyUrl": "https://open.spotify.com/artist/6Q192DXotxtaysaqNPy5yR",
+      "source": "top"
+    },
+    {
+      "id": "5LfGQac0EIXyAN8aUwmNAQ",
+      "name": "The Offspring",
+      "image": "https://i.scdn.co/image/ab6761610000e5ebffb1ffb7c417745cdad67b88",
+      "spotifyUrl": "https://open.spotify.com/artist/5LfGQac0EIXyAN8aUwmNAQ",
+      "source": "following"
+    },
+    {
+      "id": "6QtGlUje9TIkLrgPZrESuk",
+      "name": "Steve Miller Band",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb624ddceb90bdf808ed4e2e35",
+      "spotifyUrl": "https://open.spotify.com/artist/6QtGlUje9TIkLrgPZrESuk",
+      "source": "following"
+    },
+    {
+      "id": "6GhcI55xfZf5vqmmNqYzxW",
+      "name": "The Paradox",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb201e7e66c08b954d92781a04",
+      "spotifyUrl": "https://open.spotify.com/artist/6GhcI55xfZf5vqmmNqYzxW",
+      "source": "following"
+    },
+    {
+      "id": "6CwDvApcRshxhEVMP30Sq7",
+      "name": "Team Sleep",
+      "image": "https://i.scdn.co/image/ab67616d0000b2734b2a07c3a9b8230f687ca5ba",
+      "spotifyUrl": "https://open.spotify.com/artist/6CwDvApcRshxhEVMP30Sq7",
+      "source": "following"
+    },
+    {
+      "id": "3gPZCcrc8KG2RuVl3rtbQ2",
+      "name": "✝✝✝ (Crosses)",
+      "image": "https://i.scdn.co/image/ab6761610000e5ebec6291f8a6cee657dab63610",
+      "spotifyUrl": "https://open.spotify.com/artist/3gPZCcrc8KG2RuVl3rtbQ2",
+      "source": "following"
+    },
+    {
+      "id": "0L8ExT028jH3ddEcZwqJJ5",
+      "name": "Red Hot Chili Peppers",
+      "image": "https://i.scdn.co/image/ab6761610000e5ebc33cc15260b767ddec982ce8",
+      "spotifyUrl": "https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5",
+      "source": "following"
+    },
+    {
+      "id": "298H8XdYsBHii98wfAZT1S",
+      "name": "VIOLENT VIRA",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb14c07bcb4da9499543d1031d",
+      "spotifyUrl": "https://open.spotify.com/artist/298H8XdYsBHii98wfAZT1S",
+      "source": "following"
+    },
+    {
+      "id": "5nGIFgo0shDenQYSE0Sn7c",
+      "name": "Evanescence",
+      "image": "https://i.scdn.co/image/ab6761610000e5ebf42c2c9bead41b262780ea89",
+      "spotifyUrl": "https://open.spotify.com/artist/5nGIFgo0shDenQYSE0Sn7c",
+      "source": "following"
+    },
+    {
+      "id": "5NGO30tJxFlKixkPSgXcFE",
+      "name": "The Police",
+      "image": "https://i.scdn.co/image/1f73a61faca2942cd5ea29c2143184db8645f0b3",
+      "spotifyUrl": "https://open.spotify.com/artist/5NGO30tJxFlKixkPSgXcFE",
+      "source": "following"
+    },
+    {
+      "id": "29kkCKKGXheHuoO829FxWK",
+      "name": "Boston",
+      "image": "https://i.scdn.co/image/051ffa17a5832586c6e0f8ee8a705ad15114e9c0",
+      "spotifyUrl": "https://open.spotify.com/artist/29kkCKKGXheHuoO829FxWK",
+      "source": "following"
+    },
+    {
+      "id": "6H1RjVyNruCmrBEWRbD0VZ",
+      "name": "Def Leppard",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb732222a7a4c725918f485a42",
+      "spotifyUrl": "https://open.spotify.com/artist/6H1RjVyNruCmrBEWRbD0VZ",
+      "source": "following"
+    },
+    {
+      "id": "6DCIj8jNaNpBz8e5oKFPtp",
+      "name": "The Cars",
+      "image": "https://i.scdn.co/image/ccef506dcc1eafa2f44270918b3ba962e67ea3ad",
+      "spotifyUrl": "https://open.spotify.com/artist/6DCIj8jNaNpBz8e5oKFPtp",
+      "source": "following"
+    },
+    {
+      "id": "3jOstUTkEu2JkjvRdBA5Gu",
+      "name": "Weezer",
+      "image": "https://i.scdn.co/image/ab6761610000e5ebed4caac362c0498e92337a5c",
+      "spotifyUrl": "https://open.spotify.com/artist/3jOstUTkEu2JkjvRdBA5Gu",
+      "source": "following"
+    },
+    {
+      "id": "0ECwFtbIWEVNwjlrfc6xoL",
+      "name": "Eagles",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb0767e116a2307495e37cd7fb",
+      "spotifyUrl": "https://open.spotify.com/artist/0ECwFtbIWEVNwjlrfc6xoL",
+      "source": "following"
+    },
+    {
+      "id": "4Tw2N3wdvJPGEU7JqMxFfE",
+      "name": "Eddie Money",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb59808090fb17e636132b0d2a",
+      "spotifyUrl": "https://open.spotify.com/artist/4Tw2N3wdvJPGEU7JqMxFfE",
+      "source": "following"
+    },
+    {
+      "id": "0FI0kxP0BWurTz8cB8BBug",
+      "name": "Mark Knopfler",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb94b957255b1e4d4ddcc470ce",
+      "spotifyUrl": "https://open.spotify.com/artist/0FI0kxP0BWurTz8cB8BBug",
+      "source": "following"
+    },
+    {
+      "id": "3vMWY1bUrmYoSoEWLiQWOZ",
+      "name": "Glenn Frey",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb1e869d920d97389beb490b43",
+      "spotifyUrl": "https://open.spotify.com/artist/3vMWY1bUrmYoSoEWLiQWOZ",
+      "source": "following"
+    },
+    {
+      "id": "5dbuFbrHa1SJlQhQX9OUJ2",
+      "name": "Don Henley",
+      "image": "https://i.scdn.co/image/e3bb4b09ffbf0a8f420ae14837208056cf64451e",
+      "spotifyUrl": "https://open.spotify.com/artist/5dbuFbrHa1SJlQhQX9OUJ2",
+      "source": "following"
+    },
+    {
+      "id": "6IRouO5mvvfcyxtPDKMYFN",
+      "name": "Foreigner",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb8260060276f5df1577d3c55c",
+      "spotifyUrl": "https://open.spotify.com/artist/6IRouO5mvvfcyxtPDKMYFN",
+      "source": "following"
+    },
+    {
+      "id": "7Ey4PD4MYsKc5I2dolUwbH",
+      "name": "Aerosmith",
+      "image": "https://i.scdn.co/image/ab6761610000e5ebc5733401b4689b2064458e7d",
+      "spotifyUrl": "https://open.spotify.com/artist/7Ey4PD4MYsKc5I2dolUwbH",
+      "source": "following"
+    },
+    {
+      "id": "0k17h0D3J5VfsdmQ1iZtE9",
+      "name": "Pink Floyd",
+      "image": "https://i.scdn.co/image/ab6761610000e5ebc424aa2c2ffe2c2a1b1f4837",
+      "spotifyUrl": "https://open.spotify.com/artist/0k17h0D3J5VfsdmQ1iZtE9",
+      "source": "following"
+    },
+    {
+      "id": "711MCceyCBcFnzjGY4Q7Un",
+      "name": "AC/DC",
+      "image": "https://i.scdn.co/image/ab6761610000e5ebc4c77549095c86acb4e77b37",
+      "spotifyUrl": "https://open.spotify.com/artist/711MCceyCBcFnzjGY4Q7Un",
+      "source": "following"
+    }
+  ],
+  "shows": [
+    {
+      "id": "jambase:17195212",
+      "hub": "MI",
+      "artist": "Def Leppard",
+      "matchedArtists": [
+        "Def Leppard"
+      ],
+      "title": "Def Leppard at Little Caesars Arena",
+      "date": "2027-03-07",
+      "time": "19:00",
+      "status": "scheduled",
+      "previousDate": null,
+      "venue": "Little Caesars Arena",
+      "city": "Detroit",
+      "region": {
+        "@type": "State",
+        "identifier": "US-MI",
+        "name": "Michigan",
+        "alternateName": "MI"
+      },
+      "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fdef-leppard-and-goo-goo-dolls-detroit-michigan-03-07-2027%2Fevent%2F08006542AB5B5889&utm_medium=affiliate&utm_source=jambase",
+      "jambaseUrl": "https://www.jambase.com/show/def-leppard-little-caesars-arena-20270307",
+      "image": "https://www.jambase.com/wp-content/uploads/2015/06/def-leppard-1480x832.jpg"
+    },
+    {
+      "id": "jambase:17261193",
+      "hub": "MI",
+      "artist": "Papa Roach",
+      "matchedArtists": [
+        "Papa Roach"
+      ],
+      "title": "Papa Roach at Pine Knob Music Theatre",
+      "date": "2027-05-30",
+      "time": "19:00",
+      "status": "scheduled",
+      "previousDate": null,
+      "venue": "Pine Knob Music Theatre",
+      "city": "Village of Clarkston",
+      "region": {
+        "@type": "State",
+        "identifier": "US-MI",
+        "name": "Michigan",
+        "alternateName": "MI"
+      },
+      "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fpapa-roach-rise-of-the-roach-clarkston-michigan-05-30-2027%2Fevent%2F0800654FE1DF6ED5&utm_medium=affiliate&utm_source=jambase",
+      "jambaseUrl": "https://www.jambase.com/show/papa-roach-pine-knob-music-theatre-20270530",
+      "image": "https://www.jambase.com/wp-content/uploads/2026/10/papa-roach-1480x832.jpg"
+    },
+    {
+      "id": "jambase:17400739",
+      "hub": "MI",
+      "artist": "Deftones",
+      "matchedArtists": [
+        "Deftones"
+      ],
+      "title": "Deftones at Pine Knob Music Theatre",
+      "date": "2027-06-08",
+      "time": "19:00",
+      "status": "scheduled",
+      "previousDate": null,
+      "venue": "Pine Knob Music Theatre",
+      "city": "Village of Clarkston",
+      "region": {
+        "@type": "State",
+        "identifier": "US-MI",
+        "name": "Michigan",
+        "alternateName": "MI"
+      },
+      "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fdeftones-north-american-tour-2027-clarkston-michigan-06-08-2027%2Fevent%2F0800656BF5D6B375&utm_medium=affiliate&utm_source=jambase",
+      "jambaseUrl": "https://www.jambase.com/show/deftones-pine-knob-music-theatre-20270608",
+      "image": "https://www.jambase.com/wp-content/uploads/2015/06/deftones-press-2025-jimmy-fontaine-1480x832.jpg"
+    },
+    {
+      "id": "jambase:17614453",
+      "hub": "MI",
+      "artist": "Earth, Wind & Fire",
+      "matchedArtists": [
+        "Earth, Wind & Fire"
+      ],
+      "title": "Earth, Wind & Fire at Fox Theatre",
+      "date": "2027-06-19",
+      "time": "20:00",
+      "status": "scheduled",
+      "previousDate": null,
+      "venue": "Fox Theatre",
+      "city": "Detroit",
+      "region": {
+        "@type": "State",
+        "identifier": "US-MI",
+        "name": "Michigan",
+        "alternateName": "MI"
+      },
+      "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fan-evening-with-earth-wind-fire-detroit-michigan-06-19-2027%2Fevent%2F08006589F12CB618&utm_medium=affiliate&utm_source=jambase",
+      "jambaseUrl": "https://www.jambase.com/show/earth-wind-fire-fox-theatre-20270619",
+      "image": "https://www.jambase.com/wp-content/uploads/2026/10/earth-wind-fire-tour-spring-2027-1480x832.jpg"
+    },
+    {
+      "id": "jambase:17562257",
+      "hub": "MI",
+      "artist": "Third Eye Blind",
+      "matchedArtists": [
+        "Third Eye Blind",
+        "311"
+      ],
+      "title": "Third Eye Blind at Pine Knob Music Theatre",
+      "date": "2027-07-01",
+      "time": "18:15",
+      "status": "scheduled",
+      "previousDate": null,
+      "venue": "Pine Knob Music Theatre",
+      "city": "Village of Clarkston",
+      "region": {
+        "@type": "State",
+        "identifier": "US-MI",
+        "name": "Michigan",
+        "alternateName": "MI"
+      },
+      "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fthird-eye-blind-311-clarkston-michigan-07-01-2027%2Fevent%2F0800658202F5957B&utm_medium=affiliate&utm_source=jambase",
+      "jambaseUrl": "https://www.jambase.com/show/third-eye-blind-pine-knob-music-theatre-20270701",
+      "image": "https://www.jambase.com/wp-content/uploads/2024/01/third-eye-blind-live-1480x832.jpg"
+    },
+    {
+      "id": "jambase:17373262",
+      "hub": "MI",
+      "artist": "Fall Out Boy",
+      "matchedArtists": [
+        "Fall Out Boy",
+        "The Offspring"
+      ],
+      "title": "Fall Out Boy at Comerica Park",
+      "date": "2027-07-20",
+      "time": "17:30",
+      "status": "scheduled",
+      "previousDate": null,
+      "venue": "Comerica Park",
+      "city": "Detroit",
+      "region": {
+        "@type": "State",
+        "identifier": "US-MI",
+        "name": "Michigan",
+        "alternateName": "MI"
+      },
+      "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Ffall-out-boy-twilight-of-the-detroit-michigan-07-20-2027%2Fevent%2F08006566C1F559FA&utm_medium=affiliate&utm_source=jambase",
+      "jambaseUrl": "https://www.jambase.com/show/fall-out-boy-comerica-park-20270720",
+      "image": "https://www.jambase.com/wp-content/uploads/2015/06/fall-out-boy-press-pamela-littky-1480x832.jpg"
+    }
+  ],
+  "releases": [
+    {
+      "id": "4GpCWUYCFhE8ZelUvMsCob",
+      "artist": "The Paradox",
+      "title": "A Thousand Miles",
+      "type": "single",
+      "releaseDate": "2026-12-23",
+      "image": "https://i.scdn.co/image/ab67616d0000b273c099f1559016068ab4eea55a",
+      "spotifyUrl": "https://open.spotify.com/album/4GpCWUYCFhE8ZelUvMsCob"
+    }
+  ]
+}
