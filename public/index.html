@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Setlist Radar</title>
+  <style>
+    :root {
+      --bg: #0b0d10;
+      --panel: #14181f;
+      --line: #262d38;
+      --text: #f3f5f8;
+      --muted: #9aa4b2;
+      --accent: #7dd3fc;
+      --ok: #86efac;
+      --warn: #fca5a5;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: ui-sans-serif, system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.45;
+    }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 28px 18px 64px; }
+    header { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; align-items: baseline; margin-bottom: 20px; }
+    h1 { margin: 0; font-size: 1.6rem; letter-spacing: -0.02em; }
+    .meta { color: var(--muted); font-size: 0.9rem; }
+    .controls { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+    button {
+      background: var(--panel);
+      color: var(--text);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 7px 14px;
+      font-size: 0.88rem;
+      cursor: pointer;
+    }
+    button.active { border-color: var(--accent); color: var(--accent); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 12px; }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 14px;
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+    }
+    .thumb {
+      width: 56px; height: 56px; border-radius: 10px; object-fit: cover;
+      background: #1d232d; flex: 0 0 auto;
+    }
+    .tag {
+      display: inline-block; font-size: 0.72rem; font-weight: 600;
+      padding: 2px 8px; border-radius: 999px; background: #1e2633; color: var(--accent);
+      margin-bottom: 6px;
+    }
+    .tag.cancelled { color: var(--warn); background: #2d1b1e; }
+    .title { font-weight: 650; margin: 0 0 4px; }
+    .sub { color: var(--muted); font-size: 0.86rem; }
+    a { color: var(--accent); text-decoration: none; font-size: 0.85rem; }
+    a:hover { text-decoration: underline; }
+    section { margin-top: 28px; }
+    h2 { font-size: 1.1rem; margin: 0 0 12px; color: var(--ok); }
+    .empty { color: var(--muted); font-size: 0.92rem; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>Setlist Radar</h1>
+        <div class="meta" id="status">Loading public/data.json…</div>
+      </div>
+      <div class="meta" id="quota-meta"></div>
+    </header>
+
+    <div class="controls" role="group" aria-label="Hub filter">
+      <button class="active" data-hub="ALL">All Hubs</button>
+      <button data-hub="MI">Michigan</button>
+      <button data-hub="NYC">NYC</button>
+    </div>
+
+    <section>
+      <h2>Upcoming Shows</h2>
+      <div class="grid" id="shows"></div>
+    </section>
+
+    <section>
+      <h2>Recent Releases (14d)</h2>
+      <div class="grid" id="releases"></div>
+    </section>
+  </div>
+
+  <script>
+    let DATA = { shows: [], releases: [], artists: [] };
+    let activeHub = "ALL";
+
+    function esc(s = "") {
+      return String(s).replace(/[&<>"']/g, (c) => ({
+        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+      }[c]));
+    }
+
+    function render() {
+      const showsEl = document.getElementById("shows");
+      const relEl = document.getElementById("releases");
+
+      const filteredShows = (DATA.shows || []).filter(
+        (s) => activeHub === "ALL" || s.hub === activeHub
+      );
+
+      if (!filteredShows.length) {
+        showsEl.innerHTML = `<div class="empty">No matching shows for ${esc(activeHub)} yet.</div>`;
+      } else {
+        showsEl.innerHTML = filteredShows.map((s) => {
+          const isCancel = String(s.status || "").toLowerCase().includes("cancel");
+          const link = s.url || s.jambaseUrl;
+          return `
+            <article class="card">
+              ${s.image ? `<img class="thumb" src="${esc(s.image)}" alt="" loading="lazy" />` : `<div class="thumb"></div>`}
+              <div>
+                <span class="tag ${isCancel ? "cancelled" : ""}">${esc(s.hub)} · ${esc(s.date)}${s.time ? " · " + esc(s.time) : ""}</span>
+                <div class="title">${esc(s.artist)}</div>
+                <div class="sub">${esc(s.venue)} (${esc(s.city)})</div>
+                ${link ? `<div style="margin-top:6px"><a href="${esc(link)}" target="_blank" rel="noreferrer">Tickets / Info →</a></div>` : ""}
+              </div>
+            </article>
+          `;
+        }).join("");
+      }
+
+      const releases = DATA.releases || [];
+      if (!releases.length) {
+        relEl.innerHTML = `<div class="empty">No releases in the last 14 days.</div>`;
+      } else {
+        relEl.innerHTML = releases.map((r) => `
+          <article class="card">
+            ${r.image ? `<img class="thumb" src="${esc(r.image)}" alt="" loading="lazy" />` : `<div class="thumb"></div>`}
+            <div>
+              <span class="tag">${esc(r.type)} · ${esc(r.releaseDate)}</span>
+              <div class="title">${esc(r.artist)}</div>
+              <div class="sub">${esc(r.title)}</div>
+              ${r.spotifyUrl ? `<div style="margin-top:6px"><a href="${esc(r.spotifyUrl)}" target="_blank" rel="noreferrer">Open on Spotify →</a></div>` : ""}
+            </div>
+          </article>
+        `).join("");
+      }
+    }
+
+    document.querySelectorAll(".controls button").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".controls button").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        activeHub = btn.dataset.hub;
+        render();
+      });
+    });
+
+    fetch("./data.json", { cache: "no-store" })
+      .then((r) => {
+        if (!r.ok) throw new Error("HTTP " + r.status);
+        return r.json();
+      })
+      .then((data) => {
+        DATA = data;
+        const updated = data.updatedAt ? new Date(data.updatedAt).toLocaleString() : "unknown";
+        document.getElementById("status").textContent =
+          `Tracking ${(data.artists || []).length} artists · Updated ${updated}`;
+        document.getElementById("quota-meta").textContent =
+          `Last JamBase run: ${data.jbdCallsLastRun ?? "?"} calls`;
+        render();
+      })
+      .catch((err) => {
+        document.getElementById("status").textContent = `Could not load data.json (${err.message})`;
+      });
+  </script>
+</body>
+</html>
