@@ -102,6 +102,7 @@ async function checkJamBaseQuota(seen) {
     (limit !== null && used !== null ? limit - used : null);
 
   console.log(`JamBase quota check -> used: ${used ?? "?"}, remaining: ${remaining ?? "?"}, limit: ${limit ?? "?"}`);
+  console.log("JamBase quota keys:", JSON.stringify(q));
 
   const monthTag = new Date().toISOString().slice(0, 7);
   if (used !== null && used >= WARN_AT_USED && seen.quotaWarnedMonth !== monthTag) {
@@ -443,9 +444,10 @@ async function main() {
   const releases = await getRecentReleases(artists, spToken);
 
   const needsSeed = HUBS.some((h) => !state.checkpoints?.[h.id]);
+  const runLimit = needsSeed ? INITIAL_SEED_MAX_CALLS : DELTA_MAX_CALLS;
   const maxRunCalls = Math.min(
-    needsSeed ? INITIAL_SEED_MAX_CALLS : DELTA_MAX_CALLS,
-    quota.remaining !== null ? Math.max(0, quota.remaining - MIN_REMAINING_BUFFER) : DELTA_MAX_CALLS
+    runLimit,
+    quota.remaining !== null ? Math.max(0, quota.remaining - MIN_REMAINING_BUFFER) : runLimit
   );
   const runStart = new Date().toISOString();
 
