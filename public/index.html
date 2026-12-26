@@ -118,9 +118,17 @@
         showsEl.innerHTML = filteredShows.map((s) => {
           const isCancel = String(s.status || "").toLowerCase().includes("cancel");
           const link = s.url || s.jambaseUrl;
+          const artistImg = (DATA.artists || []).find(
+            (a) => a.name.toLowerCase() === String(s.artist || "").toLowerCase()
+          )?.image;
+          const primaryImg = s.image || artistImg || "";
+          const fallbackImg = artistImg || "";
+
           return `
             <article class="card">
-              ${s.image ? `<img class="thumb" src="${esc(s.image)}" alt="" loading="lazy" />` : `<div class="thumb"></div>`}
+              ${primaryImg
+                ? `<img class="thumb" src="${esc(primaryImg)}" data-fallback="${esc(fallbackImg)}" referrerpolicy="no-referrer" alt="" loading="lazy" onerror="if(this.dataset.fallback && this.src!==this.dataset.fallback){this.src=this.dataset.fallback;}else{this.outerHTML='<div class=&quot;thumb&quot;></div>';}" />`
+                : `<div class="thumb"></div>`}
               <div>
                 <span class="tag ${isCancel ? "cancelled" : ""}">${esc(s.hub)} · ${esc(s.date)}${s.time ? " · " + esc(s.time) : ""}</span>
                 <div class="title">${esc(s.artist)}</div>
@@ -138,7 +146,9 @@
       } else {
         relEl.innerHTML = releases.map((r) => `
           <article class="card">
-            ${r.image ? `<img class="thumb" src="${esc(r.image)}" alt="" loading="lazy" />` : `<div class="thumb"></div>`}
+            ${r.image
+              ? `<img class="thumb" src="${esc(r.image)}" referrerpolicy="no-referrer" alt="" loading="lazy" onerror="this.outerHTML='<div class=&quot;thumb&quot;></div>';" />`
+              : `<div class="thumb"></div>`}
             <div>
               <span class="tag">${esc(r.type)} · ${esc(r.releaseDate)}</span>
               <div class="title">${esc(r.artist)}</div>
