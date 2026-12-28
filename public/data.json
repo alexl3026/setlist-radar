@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T18:22:25.683Z",
+  "updatedAt": "2026-12-28T23:12:55.743Z",
   "jbdCallsLastRun": 3,
   "artists": [
     {
@@ -45,17 +45,17 @@
       "source": "top"
     },
     {
-      "id": "3ysp8GwsheDcBxP9q65lBg",
-      "name": "Lush",
-      "image": "https://i.scdn.co/image/ab6772690000c46c90d37cca58b8ae55c3ced104",
-      "spotifyUrl": "https://open.spotify.com/artist/3ysp8GwsheDcBxP9q65lBg",
-      "source": "top"
-    },
-    {
       "id": "6XyY86QOPPrYVGvF9ch6wz",
       "name": "Linkin Park",
       "image": "https://i.scdn.co/image/ab6761610000e5eb527d95dabbe8b8b527e8136f",
       "spotifyUrl": "https://open.spotify.com/artist/6XyY86QOPPrYVGvF9ch6wz",
+      "source": "top"
+    },
+    {
+      "id": "3ysp8GwsheDcBxP9q65lBg",
+      "name": "Lush",
+      "image": "https://i.scdn.co/image/ab6772690000c46c90d37cca58b8ae55c3ced104",
+      "spotifyUrl": "https://open.spotify.com/artist/3ysp8GwsheDcBxP9q65lBg",
       "source": "top"
     },
     {
@@ -101,10 +101,10 @@
       "source": "top"
     },
     {
-      "id": "2Ex4vjQ6mSh5woTlDWto6d",
-      "name": "Masayoshi Takanaka",
-      "image": "https://i.scdn.co/image/ab6761610000e5ebd675cbb190672fb7c8c7a9dd",
-      "spotifyUrl": "https://open.spotify.com/artist/2Ex4vjQ6mSh5woTlDWto6d",
+      "id": "3fMbdgg4jU18AjLCKBhRSm",
+      "name": "Michael Jackson",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb997cc9a4aec335d46c9481fd",
+      "spotifyUrl": "https://open.spotify.com/artist/3fMbdgg4jU18AjLCKBhRSm",
       "source": "top"
     },
     {
@@ -112,13 +112,6 @@
       "name": "The Smiths",
       "image": "https://i.scdn.co/image/481b980af463122013e4578c08fb8c5cbfaed1e9",
       "spotifyUrl": "https://open.spotify.com/artist/3yY2gUcIsjMr8hjo51PoJ8",
-      "source": "top"
-    },
-    {
-      "id": "3fMbdgg4jU18AjLCKBhRSm",
-      "name": "Michael Jackson",
-      "image": "https://i.scdn.co/image/ab6761610000e5eb997cc9a4aec335d46c9481fd",
-      "spotifyUrl": "https://open.spotify.com/artist/3fMbdgg4jU18AjLCKBhRSm",
       "source": "top"
     },
     {
@@ -150,17 +143,17 @@
       "source": "top"
     },
     {
+      "id": "2Ex4vjQ6mSh5woTlDWto6d",
+      "name": "Masayoshi Takanaka",
+      "image": "https://i.scdn.co/image/ab6761610000e5ebd675cbb190672fb7c8c7a9dd",
+      "spotifyUrl": "https://open.spotify.com/artist/2Ex4vjQ6mSh5woTlDWto6d",
+      "source": "top"
+    },
+    {
       "id": "74XFHRwlV6OrjEM0A2NCMF",
       "name": "Paramore",
       "image": "https://i.scdn.co/image/ab6761610000e5ebb10c34546a4ca2d7faeb8865",
       "spotifyUrl": "https://open.spotify.com/artist/74XFHRwlV6OrjEM0A2NCMF",
-      "source": "top"
-    },
-    {
-      "id": "3G3Gdm0ZRAOxLrbyjfhii5",
-      "name": "my bloody valentine",
-      "image": "https://i.scdn.co/image/ab6761610000e5eb21c79e4e6e1af6af9b94d3a0",
-      "spotifyUrl": "https://open.spotify.com/artist/3G3Gdm0ZRAOxLrbyjfhii5",
       "source": "top"
     },
     {
@@ -189,6 +182,13 @@
       "name": "The Jacksons",
       "image": "https://i.scdn.co/image/ab6761610000e5ebf1bfe2ad0c6fb9743556c584",
       "spotifyUrl": "https://open.spotify.com/artist/2yrbLiuBmc9j81lTX3XUuI",
+      "source": "top"
+    },
+    {
+      "id": "3G3Gdm0ZRAOxLrbyjfhii5",
+      "name": "my bloody valentine",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb21c79e4e6e1af6af9b94d3a0",
+      "spotifyUrl": "https://open.spotify.com/artist/3G3Gdm0ZRAOxLrbyjfhii5",
       "source": "top"
     },
     {
@@ -234,6 +234,13 @@
       "source": "top"
     },
     {
+      "id": "4lxfqrEsLX6N1N4OCSkILp",
+      "name": "Phil Collins",
+      "image": "https://i.scdn.co/image/ab6761610000e5ebe1b4af6dd9cad1b03d03218d",
+      "spotifyUrl": "https://open.spotify.com/artist/4lxfqrEsLX6N1N4OCSkILp",
+      "source": "top"
+    },
+    {
       "id": "5qm3bAgsYq5aBOymqkM4gG",
       "name": "Makoto Matsushita",
       "image": "https://i.scdn.co/image/ab67616d0000b273e3999c2a5bcf80a80742d8ea",
@@ -259,13 +266,6 @@
       "name": "Metro Boomin",
       "image": "https://i.scdn.co/image/ab6761610000e5eb28f1e72b31e756ea3f3a51e7",
       "spotifyUrl": "https://open.spotify.com/artist/0iEtIxbK0KxaSlF7G42ZOp",
-      "source": "top"
-    },
-    {
-      "id": "4QQgXkCYTt3BlENzhyNETg",
-      "name": "Earth, Wind & Fire",
-      "image": "https://i.scdn.co/image/ab6761610000e5eb9722e16a886767adf1178f92",
-      "spotifyUrl": "https://open.spotify.com/artist/4QQgXkCYTt3BlENzhyNETg",
       "source": "top"
     },
     {
@@ -311,13 +311,6 @@
       "source": "top"
     },
     {
-      "id": "2UazAtjfzqBF0Nho2awK4z",
-      "name": "Stone Temple Pilots",
-      "image": "https://i.scdn.co/image/ab6761610000e5eb4bb64f87db255d76538b905f",
-      "spotifyUrl": "https://open.spotify.com/artist/2UazAtjfzqBF0Nho2awK4z",
-      "source": "top"
-    },
-    {
       "id": "0xGtOrmB2hnrNRLG3vhpSo",
       "name": "Anri",
       "image": "https://i.scdn.co/image/ab67616d0000b273cfd93d36fe2365f9436587d1",
@@ -339,17 +332,10 @@
       "source": "top"
     },
     {
-      "id": "08GQAI4eElDnROBrJRGE0X",
-      "name": "Fleetwood Mac",
-      "image": "https://i.scdn.co/image/ab6761610000e5ebc8752dd511cda8c31e9daee8",
-      "spotifyUrl": "https://open.spotify.com/artist/08GQAI4eElDnROBrJRGE0X",
-      "source": "top"
-    },
-    {
-      "id": "0Zk7We5BZoDR40himAI86D",
-      "name": "Swirlies",
-      "image": "https://i.scdn.co/image/ab6761610000e5eb8b643d5fcbf2f36bd7b8c0ff",
-      "spotifyUrl": "https://open.spotify.com/artist/0Zk7We5BZoDR40himAI86D",
+      "id": "1IHjrY7ygKbmLVoUV1VcXc",
+      "name": "Superheaven",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb70e164a7c5093e347f46edb0",
+      "spotifyUrl": "https://open.spotify.com/artist/1IHjrY7ygKbmLVoUV1VcXc",
       "source": "top"
     },
     {
@@ -357,6 +343,13 @@
       "name": "Panic! At The Disco",
       "image": "https://i.scdn.co/image/ab6761610000e5ebb256ae9a4b82bfff97776ae2",
       "spotifyUrl": "https://open.spotify.com/artist/20JZFwl6HVl6yg8a4H3ZqK",
+      "source": "top"
+    },
+    {
+      "id": "34jw2BbxjoYalTp8cJFCPv",
+      "name": "Heart",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb165d73ba2189a933edf8d2e8",
+      "spotifyUrl": "https://open.spotify.com/artist/34jw2BbxjoYalTp8cJFCPv",
       "source": "top"
     },
     {
@@ -388,13 +381,6 @@
       "source": "top"
     },
     {
-      "id": "1IHjrY7ygKbmLVoUV1VcXc",
-      "name": "Superheaven",
-      "image": "https://i.scdn.co/image/ab6761610000e5eb70e164a7c5093e347f46edb0",
-      "spotifyUrl": "https://open.spotify.com/artist/1IHjrY7ygKbmLVoUV1VcXc",
-      "source": "top"
-    },
-    {
       "id": "4IliztYDlfMvzQzbx50o60",
       "name": "Flyleaf",
       "image": "https://i.scdn.co/image/ab6761610000e5ebf806c08eef7d367476b561d0",
@@ -406,13 +392,6 @@
       "name": "Slipknot",
       "image": "https://i.scdn.co/image/ab6761610000e5ebf5bd8b1496eb4fb7ca5031ad",
       "spotifyUrl": "https://open.spotify.com/artist/05fG473iIaoy82BF1aGhL8",
-      "source": "top"
-    },
-    {
-      "id": "4lxfqrEsLX6N1N4OCSkILp",
-      "name": "Phil Collins",
-      "image": "https://i.scdn.co/image/ab6761610000e5ebe1b4af6dd9cad1b03d03218d",
-      "spotifyUrl": "https://open.spotify.com/artist/4lxfqrEsLX6N1N4OCSkILp",
       "source": "top"
     },
     {
@@ -434,6 +413,13 @@
       "name": "The Charlatans",
       "image": "https://i.scdn.co/image/ab6761610000e5eb32f1361e85bd5e0f0943b139",
       "spotifyUrl": "https://open.spotify.com/artist/5fScAXreYFnuqwOgBsJgSd",
+      "source": "top"
+    },
+    {
+      "id": "08GQAI4eElDnROBrJRGE0X",
+      "name": "Fleetwood Mac",
+      "image": "https://i.scdn.co/image/ab6761610000e5ebc8752dd511cda8c31e9daee8",
+      "spotifyUrl": "https://open.spotify.com/artist/08GQAI4eElDnROBrJRGE0X",
       "source": "top"
     },
     {
@@ -971,30 +957,6 @@
       "image": "https://www.jambase.com/wp-content/uploads/2015/06/deftones-press-2025-jimmy-fontaine-1480x832.jpg"
     },
     {
-      "id": "jambase:17614453",
-      "hub": "MI",
-      "artist": "Earth, Wind & Fire",
-      "matchedArtists": [
-        "Earth, Wind & Fire"
-      ],
-      "title": "Earth, Wind & Fire at Fox Theatre",
-      "date": "2027-06-19",
-      "time": "20:00",
-      "status": "scheduled",
-      "previousDate": null,
-      "venue": "Fox Theatre",
-      "city": "Detroit",
-      "region": {
-        "@type": "State",
-        "identifier": "US-MI",
-        "name": "Michigan",
-        "alternateName": "MI"
-      },
-      "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fan-evening-with-earth-wind-fire-detroit-michigan-06-19-2027%2Fevent%2F08006589F12CB618&utm_medium=affiliate&utm_source=jambase",
-      "jambaseUrl": "https://www.jambase.com/show/earth-wind-fire-fox-theatre-20270619",
-      "image": "https://www.jambase.com/wp-content/uploads/2026/10/earth-wind-fire-tour-spring-2027-1480x832.jpg"
-    },
-    {
       "id": "jambase:17195192",
       "hub": "NYC",
       "artist": "Def Leppard",
@@ -1017,78 +979,6 @@
       "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fdef-leppard-and-goo-goo-dolls-new-york-new-york-06-23-2027%2Fevent%2F3B006544E20651DF&utm_medium=affiliate&utm_source=jambase",
       "jambaseUrl": "https://www.jambase.com/show/def-leppard-madison-square-garden-20270623",
       "image": "https://www.jambase.com/wp-content/uploads/2015/06/def-leppard-1480x832.jpg"
-    },
-    {
-      "id": "jambase:17614456",
-      "hub": "NYC",
-      "artist": "Earth, Wind & Fire",
-      "matchedArtists": [
-        "Earth, Wind & Fire"
-      ],
-      "title": "Earth, Wind & Fire at Northwell at Jones Beach Theater",
-      "date": "2027-06-24",
-      "time": "20:00",
-      "status": "scheduled",
-      "previousDate": null,
-      "venue": "Northwell at Jones Beach Theater",
-      "city": "Wantagh",
-      "region": {
-        "@type": "State",
-        "identifier": "US-NY",
-        "name": "New York",
-        "alternateName": "NY"
-      },
-      "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fearth-wind-fire-wantagh-new-york-06-24-2027%2Fevent%2F1D006584A2DA36A5&utm_medium=affiliate&utm_source=jambase",
-      "jambaseUrl": "https://www.jambase.com/show/earth-wind-fire-northwell-at-jones-beach-theater-20270624",
-      "image": "https://www.jambase.com/wp-content/uploads/2026/10/earth-wind-fire-tour-spring-2027-1480x832.jpg"
-    },
-    {
-      "id": "jambase:17614443",
-      "hub": "NYC",
-      "artist": "Earth, Wind & Fire",
-      "matchedArtists": [
-        "Earth, Wind & Fire"
-      ],
-      "title": "Earth, Wind & Fire at Beacon Theatre",
-      "date": "2027-06-25",
-      "time": "20:00",
-      "status": "scheduled",
-      "previousDate": null,
-      "venue": "Beacon Theatre",
-      "city": "New York",
-      "region": {
-        "@type": "State",
-        "identifier": "US-NY",
-        "name": "New York",
-        "alternateName": "NY"
-      },
-      "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fearth-wind-fire-new-york-new-york-06-25-2027%2Fevent%2F3B00658BF3F77C8A&utm_medium=affiliate&utm_source=jambase",
-      "jambaseUrl": "https://www.jambase.com/show/earth-wind-fire-beacon-theatre-20270625",
-      "image": "https://www.jambase.com/wp-content/uploads/2026/10/earth-wind-fire-tour-spring-2027-1480x832.jpg"
-    },
-    {
-      "id": "jambase:17614438",
-      "hub": "NYC",
-      "artist": "Earth, Wind & Fire",
-      "matchedArtists": [
-        "Earth, Wind & Fire"
-      ],
-      "title": "Earth, Wind & Fire at Beacon Theatre",
-      "date": "2027-06-26",
-      "time": "20:00",
-      "status": "scheduled",
-      "previousDate": null,
-      "venue": "Beacon Theatre",
-      "city": "New York",
-      "region": {
-        "@type": "State",
-        "identifier": "US-NY",
-        "name": "New York",
-        "alternateName": "NY"
-      },
-      "url": "https://ticketmaster.evyy.net/c/252938/271177/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fearth-wind-fire-new-york-new-york-06-26-2027%2Fevent%2F3B00658BF3FD7C90&utm_medium=affiliate&utm_source=jambase",
-      "jambaseUrl": "https://www.jambase.com/show/earth-wind-fire-beacon-theatre-20270626",
-      "image": "https://www.jambase.com/wp-content/uploads/2026/10/earth-wind-fire-tour-spring-2027-1480x832.jpg"
     },
     {
       "id": "jambase:17562257",
