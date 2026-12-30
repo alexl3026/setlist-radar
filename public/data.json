@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-29T20:38:52.934Z",
-  "jbdCallsLastRun": 2,
+  "updatedAt": "2026-12-30T23:03:55.311Z",
+  "jbdCallsLastRun": 3,
   "artists": [
-    {
-      "id": "1Xyo4u8uXC1ZmMpatF05PJ",
-      "name": "The Weeknd",
-      "image": "https://i.scdn.co/image/ab6761610000e5eb89d3ba07127dd8c954bcb70f",
-      "spotifyUrl": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ",
-      "source": "top"
-    },
     {
       "id": "7FBcuc1gsnv6Y1nwFtNRCb",
       "name": "My Chemical Romance",
       "image": "https://i.scdn.co/image/ab6761610000e5eb0c55e74e435910793888f7cf",
       "spotifyUrl": "https://open.spotify.com/artist/7FBcuc1gsnv6Y1nwFtNRCb",
+      "source": "top"
+    },
+    {
+      "id": "1Xyo4u8uXC1ZmMpatF05PJ",
+      "name": "The Weeknd",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb89d3ba07127dd8c954bcb70f",
+      "spotifyUrl": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ",
       "source": "top"
     },
     {
@@ -31,13 +31,6 @@
       "source": "top"
     },
     {
-      "id": "5INjqkS1o8h1imAzPqGZBb",
-      "name": "Tame Impala",
-      "image": "https://i.scdn.co/image/ab6761610000e5ebe412a782245eb20d9626c601",
-      "spotifyUrl": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb",
-      "source": "top"
-    },
-    {
       "id": "5Wabl1lPdNOeIn0SQ5A1mp",
       "name": "Cocteau Twins",
       "image": "https://i.scdn.co/image/ab6761610000e5eb00f01cecce8a4475c3de0998",
@@ -45,10 +38,24 @@
       "source": "top"
     },
     {
+      "id": "5INjqkS1o8h1imAzPqGZBb",
+      "name": "Tame Impala",
+      "image": "https://i.scdn.co/image/ab6761610000e5ebe412a782245eb20d9626c601",
+      "spotifyUrl": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb",
+      "source": "top"
+    },
+    {
       "id": "2DaxqgrOhkeH0fpeiQq2f4",
       "name": "Oasis",
       "image": "https://i.scdn.co/image/ab6761610000e5eb23a08396d484aa0e81d73527",
       "spotifyUrl": "https://open.spotify.com/artist/2DaxqgrOhkeH0fpeiQq2f4",
+      "source": "top"
+    },
+    {
+      "id": "0lRXEutklZUeNdWIJA1NI0",
+      "name": "CASIOPEA",
+      "image": "https://i.scdn.co/image/ab6761610000e5ebf1725ec0ade97fb35bd29f03",
+      "spotifyUrl": "https://open.spotify.com/artist/0lRXEutklZUeNdWIJA1NI0",
       "source": "top"
     },
     {
@@ -66,6 +73,13 @@
       "source": "top"
     },
     {
+      "id": "3fMbdgg4jU18AjLCKBhRSm",
+      "name": "Michael Jackson",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb997cc9a4aec335d46c9481fd",
+      "spotifyUrl": "https://open.spotify.com/artist/3fMbdgg4jU18AjLCKBhRSm",
+      "source": "top"
+    },
+    {
       "id": "4tZwfgrHOc3mvqYlEYSvVi",
       "name": "Daft Punk",
       "image": "https://i.scdn.co/image/ab6761610000e5ebd3aa7cc0e419b6c459b08e8e",
@@ -80,24 +94,10 @@
       "source": "top"
     },
     {
-      "id": "0lRXEutklZUeNdWIJA1NI0",
-      "name": "CASIOPEA",
-      "image": "https://i.scdn.co/image/ab6761610000e5ebf1725ec0ade97fb35bd29f03",
-      "spotifyUrl": "https://open.spotify.com/artist/0lRXEutklZUeNdWIJA1NI0",
-      "source": "top"
-    },
-    {
       "id": "7oPftvlwr6VrsViSDV7fJY",
       "name": "Green Day",
       "image": "https://i.scdn.co/image/ab6761610000e5eb6ff0cd5ef2ecf733804984bb",
       "spotifyUrl": "https://open.spotify.com/artist/7oPftvlwr6VrsViSDV7fJY",
-      "source": "top"
-    },
-    {
-      "id": "3fMbdgg4jU18AjLCKBhRSm",
-      "name": "Michael Jackson",
-      "image": "https://i.scdn.co/image/ab6761610000e5eb997cc9a4aec335d46c9481fd",
-      "spotifyUrl": "https://open.spotify.com/artist/3fMbdgg4jU18AjLCKBhRSm",
       "source": "top"
     },
     {
@@ -122,17 +122,17 @@
       "source": "top"
     },
     {
-      "id": "165ZgPlLkK7bf5bDoFc6Sb",
-      "name": "Limp Bizkit",
-      "image": "https://i.scdn.co/image/4654955890cb62a6abe9daadfd2b3ecdee8036e4",
-      "spotifyUrl": "https://open.spotify.com/artist/165ZgPlLkK7bf5bDoFc6Sb",
-      "source": "top"
-    },
-    {
       "id": "2Ex4vjQ6mSh5woTlDWto6d",
       "name": "Masayoshi Takanaka",
       "image": "https://i.scdn.co/image/ab6761610000e5ebd675cbb190672fb7c8c7a9dd",
       "spotifyUrl": "https://open.spotify.com/artist/2Ex4vjQ6mSh5woTlDWto6d",
+      "source": "top"
+    },
+    {
+      "id": "165ZgPlLkK7bf5bDoFc6Sb",
+      "name": "Limp Bizkit",
+      "image": "https://i.scdn.co/image/4654955890cb62a6abe9daadfd2b3ecdee8036e4",
+      "spotifyUrl": "https://open.spotify.com/artist/165ZgPlLkK7bf5bDoFc6Sb",
       "source": "top"
     },
     {
@@ -150,17 +150,17 @@
       "source": "top"
     },
     {
-      "id": "2rc78XDH9zuJP6bm78lU8Z",
-      "name": "Derek & The Dominos",
-      "image": "https://i.scdn.co/image/cfec75171b6394ae543eb906e86e4d50cbafd9dc",
-      "spotifyUrl": "https://open.spotify.com/artist/2rc78XDH9zuJP6bm78lU8Z",
-      "source": "top"
-    },
-    {
       "id": "4uFZsG1vXrPcvnZ4iSQyrx",
       "name": "C418",
       "image": "https://i.scdn.co/image/ab6761610000e5eba9b8234e3071836212561d19",
       "spotifyUrl": "https://open.spotify.com/artist/4uFZsG1vXrPcvnZ4iSQyrx",
+      "source": "top"
+    },
+    {
+      "id": "2yrbLiuBmc9j81lTX3XUuI",
+      "name": "The Jacksons",
+      "image": "https://i.scdn.co/image/ab6761610000e5ebf1bfe2ad0c6fb9743556c584",
+      "spotifyUrl": "https://open.spotify.com/artist/2yrbLiuBmc9j81lTX3XUuI",
       "source": "top"
     },
     {
@@ -178,13 +178,6 @@
       "source": "top"
     },
     {
-      "id": "2yrbLiuBmc9j81lTX3XUuI",
-      "name": "The Jacksons",
-      "image": "https://i.scdn.co/image/ab6761610000e5ebf1bfe2ad0c6fb9743556c584",
-      "spotifyUrl": "https://open.spotify.com/artist/2yrbLiuBmc9j81lTX3XUuI",
-      "source": "top"
-    },
-    {
       "id": "3G3Gdm0ZRAOxLrbyjfhii5",
       "name": "my bloody valentine",
       "image": "https://i.scdn.co/image/ab6761610000e5eb21c79e4e6e1af6af9b94d3a0",
@@ -196,6 +189,13 @@
       "name": "Justice",
       "image": "https://i.scdn.co/image/ab6761610000e5eb31f6a05c867dce1ef426c2e0",
       "spotifyUrl": "https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N",
+      "source": "top"
+    },
+    {
+      "id": "2iE18Oxc8YSumAU232n4rW",
+      "name": "The Jackson 5",
+      "image": "https://i.scdn.co/image/ab6761610000e5ebb1c1521f729404e6593fdac5",
+      "spotifyUrl": "https://open.spotify.com/artist/2iE18Oxc8YSumAU232n4rW",
       "source": "top"
     },
     {
@@ -220,10 +220,10 @@
       "source": "top"
     },
     {
-      "id": "2iE18Oxc8YSumAU232n4rW",
-      "name": "The Jackson 5",
-      "image": "https://i.scdn.co/image/ab6761610000e5ebb1c1521f729404e6593fdac5",
-      "spotifyUrl": "https://open.spotify.com/artist/2iE18Oxc8YSumAU232n4rW",
+      "id": "2rc78XDH9zuJP6bm78lU8Z",
+      "name": "Derek & The Dominos",
+      "image": "https://i.scdn.co/image/cfec75171b6394ae543eb906e86e4d50cbafd9dc",
+      "spotifyUrl": "https://open.spotify.com/artist/2rc78XDH9zuJP6bm78lU8Z",
       "source": "top"
     },
     {
@@ -234,24 +234,10 @@
       "source": "top"
     },
     {
-      "id": "4lxfqrEsLX6N1N4OCSkILp",
-      "name": "Phil Collins",
-      "image": "https://i.scdn.co/image/ab6761610000e5ebe1b4af6dd9cad1b03d03218d",
-      "spotifyUrl": "https://open.spotify.com/artist/4lxfqrEsLX6N1N4OCSkILp",
-      "source": "top"
-    },
-    {
       "id": "5qm3bAgsYq5aBOymqkM4gG",
       "name": "Makoto Matsushita",
       "image": "https://i.scdn.co/image/ab67616d0000b273e3999c2a5bcf80a80742d8ea",
       "spotifyUrl": "https://open.spotify.com/artist/5qm3bAgsYq5aBOymqkM4gG",
-      "source": "top"
-    },
-    {
-      "id": "2cnMpRsOVqtPMfq7YiFE6K",
-      "name": "Van Halen",
-      "image": "https://i.scdn.co/image/ab6761610000e5ebd8475001d2700686e1008dfb",
-      "spotifyUrl": "https://open.spotify.com/artist/2cnMpRsOVqtPMfq7YiFE6K",
       "source": "top"
     },
     {
@@ -273,6 +259,13 @@
       "name": "Anri",
       "image": "https://i.scdn.co/image/ab67616d0000b273cfd93d36fe2365f9436587d1",
       "spotifyUrl": "https://open.spotify.com/artist/0xGtOrmB2hnrNRLG3vhpSo",
+      "source": "top"
+    },
+    {
+      "id": "2cnMpRsOVqtPMfq7YiFE6K",
+      "name": "Van Halen",
+      "image": "https://i.scdn.co/image/ab6761610000e5ebd8475001d2700686e1008dfb",
+      "spotifyUrl": "https://open.spotify.com/artist/2cnMpRsOVqtPMfq7YiFE6K",
       "source": "top"
     },
     {
@@ -318,6 +311,13 @@
       "source": "top"
     },
     {
+      "id": "5FwydyGVcsQllnM4xM6jw4",
+      "name": "American Football",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb69c67c1ac91e3ee57dd6da26",
+      "spotifyUrl": "https://open.spotify.com/artist/5FwydyGVcsQllnM4xM6jw4",
+      "source": "top"
+    },
+    {
       "id": "72X6FHxaShda0XeQw3vbeF",
       "name": "Slowdive",
       "image": "https://i.scdn.co/image/ab6761610000e5eb653481f50df3c11791d6132a",
@@ -346,10 +346,10 @@
       "source": "top"
     },
     {
-      "id": "13ubrt8QOOCPljQ2FL1Kca",
-      "name": "A$AP Rocky",
-      "image": "https://i.scdn.co/image/ab6761610000e5ebad160b333f9a240f84aff7d7",
-      "spotifyUrl": "https://open.spotify.com/artist/13ubrt8QOOCPljQ2FL1Kca",
+      "id": "4lxfqrEsLX6N1N4OCSkILp",
+      "name": "Phil Collins",
+      "image": "https://i.scdn.co/image/ab6761610000e5ebe1b4af6dd9cad1b03d03218d",
+      "spotifyUrl": "https://open.spotify.com/artist/4lxfqrEsLX6N1N4OCSkILp",
       "source": "top"
     },
     {
@@ -1186,5 +1186,15 @@
       "image": "https://www.jambase.com/wp-content/uploads/2015/06/fall-out-boy-press-pamela-littky-1480x832.jpg"
     }
   ],
-  "releases": []
+  "releases": [
+    {
+      "id": "4GpCWUYCFhE8ZelUvMsCob",
+      "artist": "The Paradox",
+      "title": "A Thousand Miles",
+      "type": "single",
+      "releaseDate": "2026-12-23",
+      "image": "https://i.scdn.co/image/ab67616d0000b273c099f1559016068ab4eea55a",
+      "spotifyUrl": "https://open.spotify.com/album/4GpCWUYCFhE8ZelUvMsCob"
+    }
+  ]
 }
